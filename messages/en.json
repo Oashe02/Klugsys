@@ -1,4 +1,206 @@
 {
+  "PrivacyRights": {
+    "title": "Your Privacy Rights",
+    "subtitle": "Exercise your data protection rights under GDPR and PDPL",
+    "emailLabel": "Your Email Address",
+    "emailPlaceholder": "Enter your email address",
+    "emailRequired": "Please enter your email address",
+    "invalidEmail": "Please enter a valid email address",
+    "verificationSent": "Verification email sent! Please check your inbox and follow the instructions.",
+    "errorMessage": "An error occurred. Please try again.",
+    "whatHappensNext": "What happens next?",
+    "legalBasis": "Legal Basis",
+    "gdprInfo": "Under GDPR Article 15 (Right of Access), Article 17 (Right to Erasure), and Article 20 (Right to Data Portability)",
+    "pdplInfo": "Under UAE PDPL and Saudi PDPL data subject rights provisions",
+    "steps": [
+      "We will send a verification email to the address you provided",
+      "Click the verification link in the email to confirm your identity",
+      "Your request will be processed within 30 days as required by law",
+      "You will receive the results via email"
+    ],
+    "dataAccess": {
+      "title": "Access Your Data",
+      "description": "Request a copy of all personal data we have about you",
+      "button": "Request Data Access",
+      "processing": "Processing Access Request..."
+    },
+    "dataDeletion": {
+      "title": "Delete Your Data",
+      "description": "Request permanent deletion of all your personal data (Right to be Forgotten)",
+      "button": "Request Data Deletion",
+      "processing": "Processing Deletion Request...",
+      "warning": "⚠️ This action cannot be undone"
+    },
+    "dataPortability": {
+      "title": "Data Portability",
+      "description": "Download your data in a machine-readable format",
+      "button": "Request Data Export",
+      "processing": "Processing Export Request..."
+    }
+  },
+  "ContactForm": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch with our team",
+    "name": {
+      "label": "Full Name",
+      "placeholder": "Enter your full name",
+      "required": "Name is required"
+    },
+    "email": {
+      "label": "Business Email",
+      "placeholder": "Enter your business email",
+      "required": "Email is required",
+      "invalid": "Please enter a valid email address"
+    },
+    "company": {
+      "label": "Company Name",
+      "placeholder": "Enter your company name"
+    },
+    "industry": {
+      "label": "Industry",
+      "placeholder": "Select your industry",
+      "options": {
+        "": "Select Industry",
+        "technology": "Technology",
+        "finance": "Finance",
+        "healthcare": "Healthcare",
+        "manufacturing": "Manufacturing",
+        "retail": "Retail",
+        "consulting": "Consulting",
+        "education": "Education",
+        "government": "Government",
+        "other": "Other"
+      }
+    },
+    "message": {
+      "label": "Message",
+      "placeholder": "Tell us about your project or inquiry",
+      "required": "Message is required"
+    },
+    "consent": {
+      "label": "I agree to the processing of my personal data according to the",
+      "privacyPolicy": "Privacy Policy",
+      "required": "Consent is required"
+    },
+    "submit": "Send Message",
+    "submitting": "Sending...",
+    "success": "Thank you for your inquiry! We will respond within 24 hours.",
+    "error": "An error occurred. Please try again.",
+    "networkError": "Network error. Please check your connection and try again."
+  },
+  "PrivacyPolicy": {
+    "pageTitle": "Privacy Policy & Your Rights",
+    "lastUpdated": "Last updated",
+    "sections": {
+      "policy": "Privacy Policy",
+      "rights": "Your Rights",
+      "contact": "Contact DPO"
+    },
+    "toc": "Table of Contents",
+    "policy": {
+      "title": "Privacy Policy",
+      "intro": "KLUGSYS UG is committed to protecting your privacy and ensuring transparency about how we collect, use, and protect your personal data. This policy explains your rights and our obligations under the General Data Protection Regulation (GDPR), UAE Personal Data Protection Law (PDPL), and Saudi Personal Data Protection Law.",
+      "dataCollection": {
+        "title": "1. Data We Collect",
+        "content": "When you use our contact form or services, we may collect:\n\n**Contact Information:**\n• Name and email address (required)\n• Company name and industry (optional)\n• Your message or inquiry\n\n**Technical Information:**\n• IP address (anonymized for privacy)\n• Browser type and device information\n• Location data (country level only)\n\n**Consent Records:**\n• Date and time of consent\n• Type of consent given\n• Legal basis for processing"
+      },
+      "legalBasis": {
+        "title": "2. Legal Basis for Processing",
+        "content": "We process your personal data based on:\n\n**Consent (GDPR Art. 6(1)(a)):**\n• Contact form submissions\n• Marketing communications (if opted in)\n\n**Legitimate Interest (GDPR Art. 6(1)(f)):**\n• Responding to business inquiries\n• Improving our services\n• Security and fraud prevention\n\n**Contract Performance:**\n• Delivering requested services\n• Communication about active projects"
+      },
+      "dataUse": {
+        "title": "3. How We Use Your Data",
+        "content": "Your personal data is used solely for:\n\n• **Responding to Inquiries:** Answering your questions and providing information about our services\n• **Service Delivery:** Providing AI development, consulting, and technical services\n• **Communication:** Sending updates about projects or services you've requested\n• **Legal Compliance:** Meeting our obligations under applicable data protection laws\n• **Security:** Protecting against fraud, abuse, and security threats\n\nWe do not sell, rent, or share your personal data with third parties for marketing purposes."
+      },
+      "dataSharing": {
+        "title": "4. Data Sharing and Transfers",
+        "content": "We may share your data only in limited circumstances:\n\n**Service Providers:**\n• Email service providers (Resend) for communication\n• Cloud hosting providers (with EU/ME data residency)\n• Analytics services (anonymized data only)\n\n**Legal Requirements:**\n• When required by law or court order\n• To protect our legal rights or safety\n\n**International Transfers:**\nFor EU residents, any data transfers outside the EU are protected by adequate safeguards including Standard Contractual Clauses (SCCs)."
+      },
+      "dataRetention": {
+        "title": "5. Data Retention",
+        "content": "We retain your personal data for:\n\n**Contact Inquiries:** 24 months from last contact\n**Project Data:** Duration of project plus 7 years for legal/tax purposes\n**Consent Records:** 3 years after consent withdrawal\n**Marketing Data:** Until consent is withdrawn\n\nAfter the retention period, data is securely deleted or anonymized."
+      },
+      "security": {
+        "title": "6. Data Security",
+        "content": "We protect your data using:\n\n• **Encryption:** TLS 1.3 for data transmission, AES-256 for storage\n• **Access Controls:** Role-based access with multi-factor authentication\n• **Regular Audits:** Security assessments and vulnerability testing\n• **Incident Response:** 72-hour breach notification procedures\n• **Staff Training:** Regular privacy and security training for all team members"
+      },
+      "cookies": {
+        "title": "7. Cookies and Tracking",
+        "content": "We use minimal cookies:\n\n**Essential Cookies:**\n• Session management\n• Security features\n• Language preferences\n\n**Analytics Cookies (with consent):**\n• Website usage statistics\n• Performance monitoring\n\nYou can control cookies through your browser settings or our cookie preference center."
+      }
+    },
+    "rights": {
+      "title": "Your Data Protection Rights",
+      "intro": "Under GDPR, UAE PDPL, and Saudi PDPL, you have the following rights regarding your personal data:",
+      "list": [
+        {
+          "title": "Right of Access",
+          "description": "Request a copy of all personal data we hold about you"
+        },
+        {
+          "title": "Right to Rectification",
+          "description": "Correct any inaccurate or incomplete personal data"
+        },
+        {
+          "title": "Right to Erasure (Right to be Forgotten)",
+          "description": "Request deletion of your personal data under certain circumstances"
+        },
+        {
+          "title": "Right to Restrict Processing",
+          "description": "Limit how we use your data while we resolve any issues"
+        },
+        {
+          "title": "Right to Data Portability",
+          "description": "Receive your data in a machine-readable format"
+        },
+        {
+          "title": "Right to Object",
+          "description": "Object to processing based on legitimate interests"
+        },
+        {
+          "title": "Right to Withdraw Consent",
+          "description": "Withdraw consent at any time (does not affect past processing)"
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact Our Data Protection Officer",
+      "intro": "For any privacy-related questions or to exercise your rights:",
+      "email": "privacy@klugsys.com",
+      "phone": "+49 172 2773241",
+      "address": "KLUGSYS UG, Aachen, Germany",
+      "response": "We will respond to your inquiry within 30 days as required by law.",
+      "supervisory": {
+        "title": "Supervisory Authorities",
+        "content": "You have the right to lodge a complaint with the relevant data protection authority:",
+        "authorities": [
+          "Germany: Federal Commissioner for Data Protection and Freedom of Information (BfDI)",
+          "UAE: UAE Data Office",
+          "Saudi Arabia: Saudi Data and AI Authority (SDAIA)"
+        ]
+      }
+    }
+  },
+  "Common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "close": "Close",
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "required": "Required",
+    "optional": "Optional",
+    "yes": "Yes",
+    "no": "No",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "save": "Save",
+    "retry": "Retry"
+  },
   "Navbar": {
     "openMenu": "Open menu",
     "menuTitle": "Menu",
