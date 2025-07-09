@@ -1338,9 +1338,40 @@
     ]
   },
   "CookieConsent": {
-    "content": "We use cookies to enhance your browsing experience.",
-    "link": "Read our Privacy Policy",
-    "button": "Accept"
+    "title": "We use cookies and other tracking technologies",
+    "content": "Our site enables script that is able to read, store, and write information on your browser and device. We use this information for various purposes - to deliver content, maintain security, enable user choice, improve our sites, and for marketing purposes. You can reject all non-essential processing by choosing to accept only necessary cookies. To personalize your choice and learn more click here to adjust your preferences",
+    "link": "Privacy Policy",
+    "button": "Accept All",
+    "acceptAll": "Accept All",
+    "rejectAll": "Accept only necessary",
+    "customize": "Customize",
+    "manageButton": "Cookie Settings",
+    "savePreferences": "Save My Preferences",
+    "close": "Close",
+    "closeLabel": "Close cookie banner",
+    "preferencesTitle": "Customize Consent Preferences",
+    "preferencesDescription": "We use cookies to help you navigate efficiently and perform certain functions. You will find detailed information about all cookies under each consent category below.",
+    "alwaysActive": "Always Active",
+    "necessary": {
+      "title": "Necessary",
+      "description": "Necessary cookies are required to enable the basic features of this site, such as providing secure log-in or adjusting your consent preferences. These cookies do not store any personally identifiable data."
+    },
+    "functional": {
+      "title": "Functional",
+      "description": "Functional cookies help perform certain functionalities like sharing the content of the website on social media platforms, collecting feedback, and other third-party features."
+    },
+    "analytics": {
+      "title": "Analytics",
+      "description": "Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics such as the number of visitors, bounce rate, traffic source, etc."
+    },
+    "marketing": {
+      "title": "Marketing",
+      "description": "Marketing cookies are used to track visitors across websites. The intention is to display ads that are relevant and engaging for the individual user and thereby more valuable for publishers and third party advertisers."
+    },
+    "advertising": {
+      "title": "Advertising",
+      "description": "Advertising cookies are used to provide visitors with relevant ads and marketing campaigns. These cookies track visitors across websites and collect information to provide customized ads."
+    }
   },
   "HeritagePopups": [
     {
