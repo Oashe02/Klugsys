@@ -4,6 +4,7 @@ import { TRANSPARENT_LOGO_FOOTER } from "@/lib/assests";
 import { useTranslations } from "next-intl";
 import { LangType } from "@/types/lang";
 import Image from "next/image";
+import PrivacyRights from "@/components/PrivacyRights";
 
 export default function PrivacyPolicy() {
   const t = useTranslations();
@@ -40,6 +41,11 @@ export default function PrivacyPolicy() {
             </li>
           ))}
         </ul>
+
+        <div className="privacy-rights-component">
+          <h3 className="component-title">Exercise Your Rights</h3>
+          <PrivacyRights />
+        </div>
       </div>
     </section>
   );

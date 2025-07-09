@@ -84,3 +84,106 @@ model Log {
 
   @@map("logs")
 }
+
+model ContactSubmission {
+  id                     String        @id @default(uuid()) @map("_id")
+  submissionId           String        @unique
+  name                   String
+  email                  String
+  company                String?
+  industry               String?
+  message                String
+  language               String        @default("en")
+  country                String?
+  clientIP               String?
+  userAgent              String?
+  referer                String?
+  complianceFramework    String?
+  consentGiven           Boolean       @default(false)
+  consentTimestamp       DateTime?
+  consentDetails         Json?
+  status                 ContactStatus @default(PENDING)
+  source                 String        @default("contact_form")
+  internalEmailSent      Boolean       @default(false)
+  internalEmailError     String?
+  confirmationEmailSent  Boolean       @default(false)
+  confirmationEmailError String?
+  responseProvided       Boolean       @default(false)
+  responseProvidedAt     DateTime?
+  lastProcessedAt        DateTime?
+  createdAt              DateTime      @default(now())
+  updatedAt              DateTime      @updatedAt
+
+  @@map("contact_submissions")
+}
+
+enum ContactStatus {
+  PENDING
+  PROCESSED
+  RESPONDED
+  ARCHIVED
+}
+
+model DataProcessingLog {
+  id                  String   @id @default(uuid()) @map("_id")
+  submissionId        String?
+  contactSubmissionId String?
+  activity            String
+  dataType            String?
+  purpose             String?
+  legalBasis          String?
+  userEmail           String?
+  userCountry         String?
+  clientIP            String?
+  userAgent           String?
+  retention           String?
+  source              String?
+  consentDetails      Json?
+  complianceFramework String?
+  error               String?
+  stack               String?
+  additionalData      Json?
+  createdAt           DateTime @default(now())
+
+  @@map("data_processing_logs")
+}
+
+model UserConsent {
+  id                  String    @id @default(uuid()) @map("_id")
+  email               String
+  consentType         String // 'contact_form', 'newsletter', 'marketing'
+  consentGiven        Boolean
+  consentTimestamp    DateTime
+  consentWithdrawn    Boolean   @default(false)
+  withdrawalTimestamp DateTime?
+  consentVersion      String    @default("1.0")
+  ipAddress           String?
+  userAgent           String?
+  country             String?
+  framework           String? // 'GDPR', 'PDPL', 'STANDARD'
+  purposes            String[] // Array of purposes
+  dataTypes           String[] // Array of data types
+  retentionPeriod     String?
+  createdAt           DateTime  @default(now())
+  updatedAt           DateTime  @updatedAt
+
+  @@map("user_consents")
+}
+
+model ComplianceAudit {
+  id               String    @id @default(uuid()) @map("_id")
+  auditType        String // 'gdpr_request', 'data_deletion', 'data_export'
+  userEmail        String?
+  requestType      String? // 'access', 'deletion', 'portability'
+  status           String // 'pending', 'processed', 'completed'
+  requestData      Json?
+  responseData     Json?
+  processedBy      String?
+  processedAt      DateTime?
+  verificationCode String?
+  expiresAt        DateTime?
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+
+  @@map("compliance_audits")
+}
