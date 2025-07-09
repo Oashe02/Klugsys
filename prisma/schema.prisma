@@ -1,0 +1,86 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "mongodb"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_DATABASE_URL")
+}
+
+model User {
+  id           String      @id @default(uuid()) @map("_id")
+  displayName  String
+  email        String      @unique
+  passwordHash String?
+  googleId     String?
+  verified     Boolean     @default(false)
+  sessions     Session[]
+  createdAt    DateTime    @default(now())
+  updatedAt    DateTime    @updatedAt
+  authority    Authority[] @default([blogs_and_contents])
+
+  @@map("users")
+}
+
+enum Authority {
+  all
+  blogs_and_contents
+  blogs
+  contents
+}
+
+model Session {
+  id        String   @id @default(uuid()) @map("_id")
+  userId    String
+  expiresAt DateTime
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  updatedAt DateTime @updatedAt
+
+  @@map("sessions")
+}
+
+model Blog {
+  id         String      @id @default(uuid()) @map("_id")
+  slug       String      @unique
+  en         BlogContent
+  ar         BlogContent
+  image      String?
+  video      String?
+  category   Category?   @default(BLOG)
+  gallery    String[]
+  viewCount  Int         @default(0)
+  shareCount Int         @default(0)
+  status     BlogStatus  @default(DRAFT)
+  createdAt  DateTime    @default(now())
+  updatedAt  DateTime    @updatedAt
+
+  @@map("blogs")
+}
+
+type BlogContent {
+  title   String
+  content String
+  tags    String[]
+}
+
+enum Category {
+  NEWS
+  BLOG
+  ADVICE
+  ARTICLE
+}
+
+enum BlogStatus {
+  DRAFT
+  PUBLISHED
+}
+
+model Log {
+  id     String  @id @default(uuid()) @map("_id")
+  name   String
+  userId String?
+  value  Json
+
+  @@map("logs")
+}

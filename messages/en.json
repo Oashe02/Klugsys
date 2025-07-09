@@ -1,0 +1,1507 @@
+{
+  "Navbar": {
+    "openMenu": "Open menu",
+    "menuTitle": "Menu",
+    "close": "Close",
+    "changeLanguage": "التحول إلى اللغة العربية\nSwitch to Arabic",
+    "changeTheme": "Switch theme",
+    "searchPlaceholder": "Searching for...",
+    "navItems": [
+      {
+        "title": "About us",
+        "href": "/about-us",
+        "redirect": false
+      },
+      {
+        "title": "Our Brands",
+        "href": "/our-brand",
+        "redirect": false
+      },
+      {
+        "title": "Portfolio",
+        "href": "/portfolio",
+        "redirect": false
+      },
+      {
+        "title": "Catalogues",
+        "href": "/product-catalogue",
+        "redirect": false
+      },
+      {
+        "title": "Social Responsibility",
+        "href": "/social-responsibility",
+        "redirect": false
+      },
+      {
+        "title": "Visualizer",
+        "href": "https://visualizer.univest.com.sa",
+        "redirect": true
+      },
+      {
+        "title": "Blogs",
+        "href": "/blog",
+        "redirect": false
+      },
+      {
+        "title": "Events",
+        "href": "/events",
+        "redirect": false
+      },
+      {
+        "title": "Contact us",
+        "href": "/contact-us",
+        "redirect": false
+      }
+    ],
+    "contactForm": {
+      "title": "Get a Quote",
+      "header": {
+        "title": "Tell Us About Your Project",
+        "description": "Our Team will Contact you Shortly"
+      }
+    }
+  },
+  "Homepage": {
+    "heading": "Univest: Saudi's Premier Industrial and Decorative Coatings Leader",
+    "hero": [
+      {
+        "title": "Welcome to Univest",
+        "description": "Your trusted partner in premium paints and coatings since 1976.",
+        "buttonText": "Explore"
+      },
+      {
+        "title": "Paints With Everlasting Beauty",
+        "description": "Experience durability and elegance with our innovative paint formulas.",
+        "buttonText": "More Details"
+      },
+      {
+        "title": "Since 1976",
+        "description": "Celebrating decades of excellence - where any color is possible.",
+        "buttonText": "Our Legacy"
+      },
+      {
+        "title": "NEW LAUNCH",
+        "description": "NEW ENGLISH",
+        "buttonText": "ORDER NOW"
+      },
+      {
+        "title": "Online Shopping",
+        "description": "Now you can order online through the Dyrup Paint App.",
+        "buttonText": "Coming soon..."
+      },
+      {
+        "title": "Free Color Consultation",
+        "description": "Get expert advice on selecting the perfect color scheme for your space.",
+        "buttonText": "Get Advice"
+      },
+      {
+        "title": "Leno",
+        "description": "Transform your room with trendy special effects designed for modern spaces.",
+        "buttonText": "Elevate Style"
+      },
+      {
+        "title": "Konooz",
+        "description": "Elevate your home with a luxurious feel through our exquisite finishes.",
+        "buttonText": "Luxury Touch"
+      },
+      {
+        "title": "Dyro Floor",
+        "description": "High-performance epoxy flooring solutions that combine durability with style.",
+        "buttonText": "Upgrade Floors"
+      },
+      {
+        "title": "Color Range for Wood & Metal",
+        "description": "Enhance and protect your wood and metal surfaces with our specialized color range.",
+        "buttonText": "Protect Surfaces"
+      },
+      {
+        "title": "DYRAFFIC",
+        "description": "",
+        "buttonText": ""
+      }
+    ],
+    "WhatWeOffer": {
+      "title": "Welcome to Univest",
+      "subTitle": "What We Offer",
+      "data": [
+        {
+          "title": "01. Interior Painting"
+        },
+        {
+          "title": "02. Exterior Painting"
+        },
+        {
+          "title": "03. Industrial Coating"
+        }
+      ]
+    },
+    "WhoWeAre": {
+      "title": "Who We Are",
+      "description": "The United Industrial Investments Company (UNIVEST) was formed in 1976; a 100% Saudi company using premium-quality materials, high technology, and technical know-how from established international industry specialists to provide world-class paint and coating products. Our DYRUP brand caters to the architectural segment with products that could be applied in either interior or exterior applications. UNIVEST has the largest range of paints and coatings, with a brand portfolio consisting of DYRUP, A..D, BESTALL, STIK-TITE and others. The product portfolio ranges cover Decorative Paints, Nitro Cellulose, Polyurethane, Alkyds, Epoxy, Wood and Metal Finishes, Industrial Finishes, Can Coatings, Coil Coatings and Industrial Adhesives. Read more about Company Policy."
+    },
+    "StatsSection": [
+      {
+        "title": "Years in Business"
+      },
+      {
+        "title": "Countries Served"
+      },
+      {
+        "title": "Employees"
+      },
+      {
+        "title": "Expertise Field"
+      },
+      {
+        "title": "Client Satisfaction"
+      }
+    ],
+    "OurValues": {
+      "title": "Our Values",
+      "subTitle": "Innovation, Quality, Integrity, Collaboration, and Sustainability",
+      "data": [
+        {
+          "heading": "Our History",
+          "title": "A Legacy Since 1976",
+          "content": "Founded in 1976, Univest started as a 100% Saudi-owned company. From day one, we have focused on high-quality paints and coatings, building a name synonymous with innovation and excellence in the region."
+        },
+        {
+          "heading": "Our Vision",
+          "title": "Leading the Future of Coatings",
+          "content": "Our goal is to become the regional leader in the coatings industry by focusing on innovation, customer satisfaction, and sustainable growth. Univest is committed to driving change and exceeding expectations."
+        },
+        {
+          "heading": "Innovation",
+          "title": "Creativity Meets Technology",
+          "content": "We combine advanced technology with creative thinking to deliver world-class products that redefine industry standards. Our R&D teams work tirelessly to stay ahead of tomorrow's challenges."
+        },
+        {
+          "heading": "Sustainability",
+          "title": "Commitment to a Better Future",
+          "content": "Univest is dedicated to eco-friendly practices, ensuring our products balance performance with environmental responsibility. We aim to create solutions that protect our planet."
+        },
+        {
+          "heading": "Customer Focus",
+          "title": "Built on Trust and Excellence",
+          "content": "Customer satisfaction is at the heart of our operations. From proactive support to tailored solutions, Univest strives to exceed customer expectations in every interaction."
+        },
+        {
+          "heading": "Our Present",
+          "title": "Industry Leader Today",
+          "content": "With a diverse portfolio of products under brands like DYRUP, A.D, BESTALL, and STIK-TITE, Univest serves sectors such as decorative paints, industrial finishes, and adhesives. We maintain high standards with ISO, ASTM, and SASO certifications."
+        }
+      ]
+    },
+    "VisionMission": {
+      "vision": {
+        "title": "Our Vision",
+        "content": "To become the undisputed regional leader in the coating industry; driven by innovation, customer satisfaction, growth and profitability."
+      },
+      "mission": {
+        "title": "Our Mission",
+        "content": "To inspire & empower employees and realize the aspirations of all stakeholders."
+      },
+      "philosophy": {
+        "title": "Our Philosophy",
+        "quote": "To complement technology with creativity and produce world-class coating products",
+        "content": "At UNIVEST we have a mission to improve peoples's lives by designing unique paints that enhance their living environments. Our philosophy rests on this mission and is supported by seasoned R&D experts, state-of-the-art technology, efficient logistics and proactive customer service."
+      }
+    },
+    "OurServices": {
+      "title": "Our Services",
+      "subTitle": "Comprehensive solutions tailored to meet your needs with excellence and precision.",
+      "data": [
+        {
+          "title": "Technical Support",
+          "description": "Preparing quotations, technical submittals, prequalification documents, mockups, etc"
+        },
+        {
+          "title": "After Sales Service",
+          "description": "Assisting customers with the application at site, providing site supervision if needed."
+        },
+        {
+          "title": "Customer Training",
+          "description": "Offering training sessions to help customers understand and use the product effectively."
+        },
+        {
+          "title": "Customer Resolution",
+          "description": "Responding to customer complaints within 24 hours to ensure quick resolution."
+        },
+        {
+          "title": "Storage Solutions",
+          "description": "Storage forecasted products ready for customer call off."
+        },
+        {
+          "title": "Tinting Machines",
+          "description": "Setting up tinting machines, training customers on their use, and providing ongoing maintenance."
+        }
+      ]
+    },
+    "OurComprehensiveApproach": {
+      "title": "Our Comprehensive Approach",
+      "subTitle": "Pioneering Research, Advanced Production, Stringent Quality Control, and Efficient Logistics",
+      "data": [
+        {
+          "id": "research",
+          "title": "Research & Development",
+          "description": "Our Research & Development department is the driving force behind innovation. Here, brilliant minds collaborate to push the boundaries of what's possible. From conceptualizing groundbreaking ideas to conducting rigorous experiments, our R&D team is dedicated to creating solutions that shape the future of our industry. With state-of-the-art facilities and a culture that encourages creative thinking, we're constantly exploring new technologies and methodologies to stay ahead of the curve.",
+          "additionalInfo": "Our R&D team has filed over 500 patents in the last year alone, demonstrating our commitment to groundbreaking innovation. We invest heavily in emerging technologies such as artificial intelligence, quantum computing, and sustainable energy solutions. Our collaborative approach involves partnerships with leading universities and research institutions worldwide."
+        },
+        {
+          "id": "production",
+          "title": "Production",
+          "description": "The Production department is where ideas come to life. Our cutting-edge manufacturing facilities are equipped with the latest technology to ensure efficient and high-quality output. Our skilled technicians and engineers work in harmony to transform raw materials into finished products, adhering to strict standards and timelines. We pride ourselves on our ability to scale production while maintaining consistency and excellence in every item that leaves our factory floor.",
+          "additionalInfo": "Our production facilities operate 24/7, utilizing advanced robotics and AI-driven quality control systems. We've implemented lean manufacturing principles, reducing waste by 40% and increasing productivity by 25% in the past year. Our commitment to sustainability is evident in our use of renewable energy sources and eco-friendly materials throughout the production process."
+        },
+        {
+          "id": "quality",
+          "title": "Quality Control",
+          "description": "Quality Control is the guardian of our reputation. This department ensures that every product meets our exacting standards before it reaches our customers. Our meticulous QC team employs a range of testing methods and inspection processes to identify and rectify any issues. From material testing to functionality checks, we leave no stone unturned in our quest for perfection. Our commitment to quality is what sets us apart and keeps our customers coming back.",
+          "additionalInfo": "We've implemented a Six Sigma approach, achieving a defect rate of less than 3.4 defects per million opportunities. Our QC team utilizes cutting-edge technologies such as machine vision and AI-powered predictive analytics to catch potential issues before they occur. We also conduct regular supplier audits and provide continuous training to our staff to maintain our high-quality standards."
+        },
+        {
+          "id": "logistics",
+          "title": "Logistics",
+          "description": "The Logistics department is the backbone of our operations, ensuring that our products reach customers efficiently and on time. This team masterminds the complex choreography of inventory management, warehousing, and transportation. Using advanced tracking systems and optimized routes, we maintain a seamless flow of goods from our facilities to destinations worldwide. Our logistics experts are constantly innovating to reduce transit times, minimize costs, and enhance the overall customer experience.",
+          "additionalInfo": "We've recently implemented blockchain technology for end-to-end supply chain transparency, allowing real-time tracking of products from manufacture to delivery. Our AI-powered demand forecasting system has reduced inventory costs by 15% while improving product availability. We're also proud of our green logistics initiatives, which have reduced our carbon footprint by 30% through the use of electric vehicles and optimized routing algorithms."
+        }
+      ]
+    },
+    "ProductCatalogue": {
+      "title": "Product Catalogue",
+      "subTitle": "Explore a wide range of innovative, high-quality products designed to meet every need with excellence."
+    },
+    "WhyChooseUs": {
+      "title": "Why Choose Us",
+      "subTitle": "Experience unmatched quality, innovative solutions, and exceptional customer support that set us apart.",
+      "data": [
+        {
+          "title": "Undisputed Quality",
+          "description": "Top-quality, long-lasting products."
+        },
+        {
+          "title": "Competitive Prices",
+          "description": "Best value for your money."
+        },
+        {
+          "title": "After Sales Service",
+          "description": "Reliable support whenever needed."
+        },
+        {
+          "title": "Ease to Customize Products",
+          "description": "Flexible customization options."
+        }
+      ]
+    },
+    "NewsAndEvents": {
+      "title": "News and Events",
+      "subTitle": "Stay updated with the latest announcements, milestones, and industry events shaping our journey.",
+      "data": [
+        {
+          "title": "New showroom in Al-Jouf",
+          "description": "Univest is pleased to announce the successful opening of its new showroom in Al-Jouf. The event marked a significant milestone in the company’s regional expansion, introducing a refined selection of luxury paints and contemporary finishes from Dyrup. This new location strengthens Univest’s presence in the Saudi market and reinforces its commitment to delivering premium-quality products and services across the Kingdom.",
+          "additional": "This showroom launch reflects Univest’s strategic focus on regional growth and customer accessibility. We look forward to serving the Al-Jouf community with innovation, style, and the trusted quality that defines our brand."
+        },
+        {
+          "title": "Stars of the Month",
+          "description": "George Suarez & Muzaffer Ali",
+          "additional": "Congratulations to George Suarez and Muzaffer Ali on being the Stars of the Month for the month of August 2024!"
+        },
+        {
+          "title": "Saudi National Day 94",
+          "description": "Saudi National Day is celebrated annually on September 23rd to commemorate the renaming of the Kingdom of Nejd and Hejaz to the Kingdom of Saudi Arabia in 1932 following a royal decree from King Abdul Aziz Ibn Saud. DYRUP Paints, being a 100% Saudi-owned company prides itself in being a part of this great nation of ours.",
+          "additional": "DYRUP Paints proudly celebrates Saudi National Day 94, reaffirming our commitment to quality and innovation in serving the nation and its community."
+        },
+        {
+          "title": "International Coffee Day",
+          "description": "International Coffee Day (1st October) is an occasion that is used to promote and celebrate coffee as a beverage, with events now occurring in places across the world. The first official date was 1st October 2015, as agreed by then International Coffee Organization and was launched in Milan.",
+          "additional": "Since we here at UNIVEST are all big fans of coffee (& its effects on productivity!), we welcomed this day as an opportunity to invite all our team to consume copious amounts of brew!"
+        }
+      ],
+      "readmore": "Read More"
+    },
+    "OurAlliance": {
+      "title": "Our Alliances",
+      "subTitle": "Partnering with industry leaders to deliver innovative solutions and drive mutual success."
+    },
+    "Testimonials": {
+      "title": "What Our Customers Say",
+      "subTitle": "Hear from our satisfied customers about their experiences and the value we bring to their journey.",
+      "data": [
+        {
+          "text": "The quality of their paints is outstanding. My walls look amazing!",
+          "author": "Fatima Rahman",
+          "rating": 5
+        },
+        {
+          "text": "Great color consultation service. They helped me choose the perfect shade.",
+          "author": "Omar Kareem",
+          "rating": 5
+        },
+        {
+          "text": "Professional service and excellent products. Highly recommended!",
+          "author": "Layla Saeed",
+          "rating": 5
+        }
+      ]
+    },
+    "ContactUsForm": {
+      "title": "Get in Touch",
+      "subTitle": "Have questions or want to discuss a project? We'd love to hear from you. Fill out the form below and we'll get back to you within 24 hours.",
+      "card1": {
+        "title": "Send us a Message",
+        "description": "Fill out the form below and we'll respond as soon as possible.",
+        "firstName": "First Name",
+        "firstNamePlaceholder": "First Name",
+        "lastName": "Last Name",
+        "lastNamePlaceholder": "Last name",
+        "email": "Email",
+        "emailPlaceholder": "Your Email",
+        "phone": "Phone",
+        "phonePlaceholder": "Phone Number",
+        "message": "Message",
+        "messagePlaceholder": "Message",
+        "send": "Send Message",
+        "sending": "Sending..."
+      },
+      "card2": {
+        "contactInfo": {
+          "title": "Contact Information",
+          "description": "Reach out to us directly through these channels",
+          "email": {
+            "label": "Email"
+          },
+          "phone": {
+            "label": "Toll Free Number"
+          }
+        },
+        "officeHours": {
+          "title": "Office Hours",
+          "description": "We're available during these hours",
+          "hours": {
+            "opened": {
+              "label": "Sunday - Thrusday",
+              "time": "8:00 AM to 4:00 PM"
+            },
+            "closed": {
+              "label": "Friday and Saturday",
+              "time": "Closed"
+            }
+          }
+        }
+      },
+      "location": {
+        "title": "Our Location",
+        "subTitle": "Our locations are spread across Saudi Arabia."
+      },
+      "contactPage": {
+        "tollFree": "Toll Free",
+        "whatsapp": "Whatsapp",
+        "email": "Email",
+        "address": {
+          "title": "Address",
+          "address": "NEW INDUSTRIAL AREA, PHASE 3, STREET 252, P.O. BOX 7532, RIYADH 11472"
+        }
+      }
+    }
+  },
+  "AboutUsPage": {
+    "hero": {
+      "title": "Company Profile",
+      "subTitle": "Established in 1976, providing world-class paint and coating products"
+    },
+    "companyProfile": {
+      "title": "Company Profile",
+      "subTitle": "The United Industrial Investments Company (UNIVEST) was formed in 1976; a 100% Saudi company using premium-quality materials, high technology, and technical know-how from established international industry specialists to provide world-class paint and coating products. Our DYRUP brand caters to the architectural segment with products that could be applied in either interior or exterior applications. UNIVEST has the largest range of paints and coatings, with a brand portfolio consisting of DYRUP, A..D, BESTALL, STIK-TITE and others. The product portfolio ranges cover Decorative Paints, Nitro Cellulose, Polyurethane, Alkyds, Epoxy, Wood and Metal Finishes, Industrial Finishes, Can Coatings, Coil Coatings and Industrial Adhesives. Read more about Company Policy.\n\nSubsidiary of the Alliance Holding Company includes famous brands and world class leaders."
+    },
+    "OurJourney": {
+      "title": "Our Journey",
+      "subTitle": "Discover our path of innovation, growth, and unwavering commitment to excellence since 1976.",
+      "timeline": "Timeline",
+      "keyMilestones": "Key Milestones",
+      "tb1": "Title",
+      "tb2": "Milestone",
+      "data": [
+        {
+          "year": "DYRUP",
+          "event": "The DYRUP brand was introduced to the market, focusing on the architectural segment. This launch aimed to provide high-quality products specifically designed for both interior and exterior applications, ensuring durability and aesthetic appeal."
+        },
+        {
+          "year": "Focus on Innovation",
+          "event": "DYRUP set a benchmark in the paint industry by incorporating advanced technologies, allowing for a wide range of vibrant colors and environmentally friendly options that met modern architectural demands."
+        },
+        {
+          "year": "Expanding Product Range",
+          "event": "In its early years, DYRUP consistently expanded its product portfolio, offering solutions tailored to a variety of construction and renovation projects, thereby solidifying its reputation in the industry."
+        },
+        {
+          "year": "Acquisition of SIPCO",
+          "event": "In 2006, Univest acquired SIPCO, a leading brand in the industrial segment. This strategic acquisition allowed the company to diversify its offerings and strengthen its presence in the industrial coatings market."
+        },
+        {
+          "year": "Integration with Univest",
+          "event": "Following the acquisition, SIPCO's expertise and product range were seamlessly integrated into Univest’s operations, ensuring a smooth transition and complementing the company’s existing product portfolio."
+        },
+        {
+          "year": "Commitment to Sustainability",
+          "event": "Univest demonstrated a strong commitment to sustainability by leveraging SIPCO's industrial expertise to develop eco-friendly products, aligning with global trends and customer expectations for sustainable solutions."
+        }
+      ]
+    },
+    "imageGallery": {
+      "title": "Our Company at a Glance",
+      "data": [
+        {
+          "alt": "Factory",
+          "description": "Our state-of-the-art manufacturing facility"
+        },
+        {
+          "alt": "Products",
+          "description": "Wide range of high-quality paint products"
+        },
+        {
+          "alt": "Research",
+          "description": "Cutting-edge research and development lab"
+        },
+        {
+          "alt": "Team",
+          "description": "Our dedicated team of professionals"
+        },
+        {
+          "alt": "Quality Control",
+          "description": "Rigorous quality control processes"
+        },
+        {
+          "alt": "Sustainability",
+          "description": "Commitment to sustainable practices"
+        }
+      ]
+    },
+    "parallaxImages": [
+      {
+        "alt": "Univest brand logo and identity",
+        "text": ""
+      },
+      {
+        "alt": "Univest factory and production line",
+        "text": "Where quality painting begins."
+      },
+      {
+        "alt": "Univest global exporting operations",
+        "text": "Excellence delivered worldwide."
+      },
+      {
+        "alt": "Univest team inside the workspace",
+        "text": "Driven by passion and innovation."
+      },
+      {
+        "alt": "Univest product godown",
+        "text": "Wide range of high-quality paints."
+      }
+    ],
+    "contact": {
+      "contactTitle": "Contact",
+      "numberTitle": "Toll Free Number",
+      "emailTitle": "Email",
+      "locationTitle": "Location",
+      "location": "NEW INDUSTRIAL AREA, PHASE 3, STREET 252, P.O. BOX 7532, RIYADH 11472"
+    },
+    "coreValues": [
+      {
+        "title": "Under Promise & Over Deliver",
+        "description": "Exceed customers' expectations by always giving them MORE than what our business promises"
+      },
+      {
+        "title": "Nurture",
+        "description": "Transform our employees into a winning workforce"
+      },
+      {
+        "title": "Inspire",
+        "description": "Employees in their efforts to create a successful company - financially, socially & environmentally"
+      },
+      {
+        "title": "Value",
+        "description": "Continuously improve everything we do to earn customers' enthusiasm"
+      },
+      {
+        "title": "Ethical",
+        "description": "We are Ethical & Transparent to all in everything we do"
+      },
+      {
+        "title": "Strive",
+        "description": "Always challenging ourselves to think innovatively"
+      },
+      {
+        "title": "Teamwork",
+        "description": "Committed to working together to deliver sustainable growth"
+      }
+    ],
+    "executiveMessage": {
+      "name": "Ahmed Amin Kasem",
+      "welcome": "Dear Valued Partner,",
+      "message": [
+        "UNIVEST is a 100% Saudi-owned company strategically using best-in-class quality, technology, and technical knowhow. Reflecting on our journey, I am extremely pleased with our achievements, accolades, and success.",
+        "Going forward, I am confident that our business plans will further solidify our position as a leading force in the paint and coatings industry. Our initiatives in product quality, productivity improvements, resource management, and customer service excellence will drive UNIVEST's overall performance.",
+        "Our business strategy focuses on building deep capabilities and market understanding with exceptional customer service. Product innovation remains our primary focus, with our R&D team continually developing unique solutions.",
+        "Our integrated sales, marketing, R&D, and customer service functions, along with aggressive marketing strategies and execution excellence, will help us achieve our growth objectives and generate significant value for all stakeholders."
+      ]
+    },
+    "ourClients": {
+      "title": "Our Clients"
+    },
+    "ourPartners": {
+      "title": "Our Partners"
+    },
+    "qualityCertificates": {
+      "title": "Quality Certificates"
+    },
+    "ourFactory": {
+      "title": "Our Factory",
+      "image": [
+        {
+          "title": "State-of-the-Art Facilities"
+        },
+        {
+          "title": "Advanced Production Lines"
+        }
+      ],
+      "data": [
+        {
+          "title": "DIVERSE OPERATING PLANTS",
+          "description": "Water, Solvent & Glue plants optimize production and distribution across Saudi Arabia, with strategic locations ensuring efficient market coverage and rapid fulfillment."
+        },
+        {
+          "title": "HIGH PRODUCTION CAPACITY",
+          "description": "With over 50,000 tons of paints and adhesives produced each year, Univest can cater to both domestic and international markets with consistent quality and supply.",
+          "sold": "Tons of product manufactured annually"
+        },
+        {
+          "title": "DIVERSIFIED PRODUCT RANGE",
+          "description": "Our extensive production capabilities enable us to offer a variety of products including interior and exterior paints, industrial coatings and specialty adhesives for diverse applications."
+        }
+      ],
+      "note": "UNIVEST's scale and capacity underscore our commitment to quality and innovation in the paint industry."
+    },
+    "ourWarehouse": {
+      "title": "Our Warehouse",
+      "image": [
+        {
+          "title": "Modern Storage Solutions"
+        },
+        {
+          "title": "Dedicated Delivery Fleet"
+        },
+        {
+          "title": "Efficient Handling Operations"
+        }
+      ],
+      "data": {
+        "card1": {
+          "title": "STORAGE FACILITIES",
+          "data": [
+            "The warehouses are equipped with modern storage facilities to ensure the quality and safety.",
+            "Efficient distribution of our products across various regions.",
+            "Maintaining a steady supply chain and meeting customer demands promptly.",
+            "Temperature-controlled environments, proper ventilation system and Movable Racks."
+          ]
+        },
+        "card2": {
+          "title": "LOGISTICS",
+          "data": [
+            {
+              "title": "Advanced Solutions",
+              "description": "Advanced logistics solutions to manage inventory and streamline the distribution process."
+            },
+            {
+              "title": "Real-time Tracking",
+              "description": "Real-time tracking and efficient handling of orders for optimal customer satisfaction."
+            }
+          ]
+        }
+      }
+    },
+    "ourProjects": {
+      "title": "Our Projects",
+      "data": [
+        {
+          "title": "Dar Al Hasa Project (Golden Tower Co.)"
+        },
+        {
+          "title": "Tahlfa Housing Project (Almaz Al Khalil Co.)"
+        },
+        {
+          "title": "Salwa Housing Project (Salhia Co.)"
+        },
+        {
+          "title": "Jeddah Court & Customs (SDICO)"
+        },
+        {
+          "title": "Private Villas and Palaces (Arabian Paint Co.)"
+        }
+      ]
+    }
+  },
+  "OurBrandPage": {
+    "title": "Premium Quality",
+    "subTitle": "Uncover a spectrum of possibilities",
+    "data": [
+      {
+        "title": "DIYAR Vibes",
+        "description": "Welcome to DIYAR Vibes — a signature collection of premium wall colors curated to reflect your personality, mood, and style. Inspired by nature, designed for modern interiors, and developed to suit the Middle Eastern lifestyle, DIYAR Vibes offers a fresh approach to color."
+      },
+      {
+        "title": "DYRUP",
+        "description": "UNIVEST's flagship decorative brand Dyrup utilizes advanced technology, constant innovation, and materials of the highest quality. The company's vision for Dyrup is to offer an unmatched product-line to the Saudi and GCC markets. Currently, DYRUP is ranked among the top in the region, and it has been producing paints of the highest quality standards since 1976. Dyrup offers a wide range of Architectural Coating Systems that include Emulsions, Alkyds, Acrylic, Polyurethanes, Epoxies, Special Effects, & Textures for exterior surfaces."
+      },
+      {
+        "title": "AD",
+        "description": "UNIVEST's conception and development for its brand A··D was to cater to a specific segment of the market. Our flagship premium-quality industrial brand, A··D Paints, is the often-imitated but never-replicated gold-standard in the Saudi industrial coatings market, providing the ultimate protection when used on suitable substrates. It is particularly useful where fast-drying and spray-application are required. The A··D range is ideal for doors, window frames, transport vehicles, and all other metal or wooden furniture & surfaces."
+      },
+      {
+        "title": "STIKTITE",
+        "description": "Stik-Tite is the leading synthetic Adhesive in the region, boasting excellent flow and strong bonding-properties, for lamination, packaging and other Industries. Stik-Tite has a high-quality product range (both water-based & epoxy), in both Lamination & Folding, for Wood, Paper, Gypsum-board, Cardboard & Fiberglass, and general packaging. Stik-Tite also offers custom-tailored adhesive solutions in accordance to our valued clients' specific requirements."
+      },
+      {
+        "title": "BESTALL",
+        "description": "Bestall is specifically manufactured for the use on metals and woods. It is a high-quality multi-use coating that can be used for a wide range of applications throughout the industrial coatings industry. Bestall is ideal for doors, window frames, transport vehicles, and all other metal or wooden furniture & surfaces."
+      }
+    ]
+  },
+  "PortfolioPage": {
+    "title": "Our Portfolio",
+    "subTitle": "Explore our diverse portfolio and witness the transformative power of Univest's products.",
+    "data": [
+      {
+        "title": "Decorative Paints",
+        "description": "High-quality paints for interior and exterior use"
+      },
+      {
+        "title": "Industrial Coating",
+        "description": "Durable coatings for industrial applications"
+      }
+    ],
+    "decorativePaints": {
+      "heroTitle": "Decorative Paints",
+      "tabs": {
+        "interior": {
+          "title": "Interior",
+          "heroTitle": "Interior Painting",
+          "InteriorPaintColorTabsTitle": "Choose The Best Paint",
+          "InteriorPaintColorTabsSubTitle": "Experiment with various colors and finishes to discover the perfect combination that brings a soothing calmness to your room and relaxes your eyes.",
+          "ImagesTabsTitle": "Checkout Some Of The Finishes",
+          "ImagesTabsSubTitle": "Explore a range of stunning finishes designed to elevate your space and create an atmosphere of serenity and style.",
+          "imagesTabsItems": {
+            "konooz": [
+              {
+                "name": "Touch Silver",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/KONOOZ-Touch-Silver.jpg"
+              },
+              {
+                "name": "Classic Silver",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/KONOOZ-Classic-Silver.jpg"
+              },
+              {
+                "name": "Touch Gold",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/KONOOZ-Touch-Gold.jpg"
+              },
+              {
+                "name": "Classic Gold",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/KONOOZ-Classic-Gold.jpg"
+              },
+              {
+                "name": "Classic Green",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/KONOOZ.jpg"
+              },
+              {
+                "name": "Classic Silver",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/KONOOZ-Classic-Silver-1.jpg"
+              }
+            ],
+            "leno": [
+              {
+                "name": "Crackle Effect",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/LENO-Crackle-Effect.jpg"
+              },
+              {
+                "name": "Swirl Effect",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/LENO-Swirl-Effect.jpg"
+              },
+              {
+                "name": "Twine Effect",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/LENO-Twine-Effect.jpg"
+              },
+              {
+                "name": "Corduroy Effect",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/LENO-Corduroy-Effect.jpg"
+              },
+              {
+                "name": "Wood Grooves Effect",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/LENO-Wood-Grooves-Effect.jpg"
+              },
+              {
+                "name": "Sea Weeds Effect",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/LENO-Sea-Weeds-Effect.jpg"
+              }
+            ],
+            "perla": [
+              {
+                "name": "",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/Perla.jpg"
+              }
+            ],
+            "marblesque plus": [
+              {
+                "name": "",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/Marblesque.jpg"
+              }
+            ],
+            "Levigato": [
+              {
+                "name": "Bronze",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/LEVIGATO-Bronze.jpg"
+              },
+              {
+                "name": "Silver",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/LEVIGATO-Silver.jpg"
+              }
+            ],
+            "stampa": [
+              {
+                "name": "Silver",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/STAMPA-Silver.jpg"
+              },
+              {
+                "name": "Bronze",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/STAMPA-Bronze.jpg"
+              }
+            ]
+          }
+        },
+        "exterior": {
+          "title": "Exterior",
+          "heroTitle": "Exterior Painting",
+          "ImagesTabsTitle": "Discover Our Beautiful Finishes",
+          "ImagesTabsSubTitle": "Uncover an array of elegant finishes crafted to enhance your space and foster a sense of tranquility and sophistication.",
+          "imagesTabsItems": {
+            "dyrostone": [
+              {
+                "name": "",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/001.jpg"
+              },
+              {
+                "name": "",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/06.jpg"
+              }
+            ],
+            "dyrup scratch": [
+              {
+                "name": "",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/08.jpg"
+              },
+              {
+                "name": "",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/09.jpg"
+              },
+              {
+                "name": "",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/03.jpg"
+              }
+            ],
+            "dyrup texture": [
+              {
+                "name": "",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/05.jpg"
+              },
+              {
+                "name": "",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/02.jpg"
+              }
+            ],
+            "fresco": [
+              {
+                "name": "",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/04.jpg"
+              },
+              {
+                "name": "",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/10.jpg"
+              }
+            ],
+            "andalus": [
+              {
+                "name": "",
+                "image": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/07.jpg"
+              }
+            ]
+          }
+        }
+      },
+      "note": {
+        "title": "Note",
+        "description": "The color that appears on the screen may not be the exact color of the paint due to the variance in monitor calibration.",
+        "more": "For more details please view our",
+        "linkTitle": "catalogues section"
+      }
+    },
+    "industrialCoating": {
+      "title": "Industrial Coating",
+      "data": [
+        {
+          "title": "Wood & Metal",
+          "description": "Coatings that enhance protection for wood and metal surfaces."
+        },
+        {
+          "title": "Industrial Finishes",
+          "description": "High-performance finishes providing durability in industrial environments."
+        },
+        {
+          "title": "Can Coatings",
+          "description": "Protective coatings for cans, resistant to corrosion, scratches, and wear."
+        },
+        {
+          "title": "Coil Coatings",
+          "description": "Coatings offering long-lasting protection for coils against environmental"
+        },
+        {
+          "title": "Adhesives",
+          "description": "Reliable adhesives designed for strong bonding in industrial applications."
+        }
+      ],
+      "WoodAndMetal": {
+        "title": "Wood and Metal",
+        "WoodAndMetalHero": {
+          "title": "Wood and Metal",
+          "description": "UNIVEST offers a wide-range of premium-quality wood & metal finishes in a wide selection of standard colors-other color options are also available under special orders. Our finishes give durable and high-performance protection to surfaces against the harshest elements. Our main wood and. metal finishes brands include: DYRUP, A..D, & BESTALL, among others. These products are suitable for doors, window frames, transport vehicles, and all other metal or wooden furniture & surfaces."
+        },
+        "DyrupColorRange": {
+          "title": {
+            "first": "DYRUP",
+            "second": "WOOD",
+            "third": "METAL",
+            "fourth": "COLOR RANGE"
+          },
+          "description": "Explore our wide range of colors for wood and metal finishes."
+        },
+        "DyrupWoodStains": {
+          "title": {
+            "first": "DYRUP",
+            "second": "WOOD",
+            "third": "STAINS"
+          },
+          "description": "DYRUP Wood Stains provide a high-quality protective and decorative finish for wooden surfaces. Choose from a range of vibrant colors to enhance the natural beauty of wood."
+        },
+        "ADColorRange": {
+          "title": {
+            "first": "A..D",
+            "second": "WOOD",
+            "third": "METAL",
+            "fourth": "COLOUR RANGE"
+          },
+          "description": "A..D’s wood and metal colour range provides superior protection and a wide selection of vibrant shades for both interior and exterior surfaces. Ideal for professionals and DIY enthusiasts seeking durable, weather-resistant finishes."
+        },
+        "ADWoodStains": {
+          "title": {
+            "first": "A..D",
+            "second": "WOOD",
+            "third": "STAINS"
+          },
+          "description": "A..D Wood Stains are formulated to highlight the natural beauty of wood, offering lasting color and protection for both interior and exterior surfaces."
+        },
+        "BestallColorRange": {
+          "title": {
+            "first": "BESTALL",
+            "second": "WOOD",
+            "third": "METAL",
+            "fourth": "COLOUR RANGE"
+          },
+          "description": "BESTALL Wood & Metal Colour Range offers reliable finishes in a variety of vibrant hues for protecting and beautifying your surfaces."
+        },
+        "BestallWoodStains": {
+          "title": {
+            "first": "BESTALL",
+            "second": "WOOD",
+            "third": "STAINS"
+          },
+          "description": "BESTALL Wood & Stains are formulated to highlight the natural beauty of wood, offering a variety of shades and lasting protection for different surfaces."
+        }
+      },
+      "industrialFinishes": {
+        "title": "Industrial Finishes",
+        "description": "UNIVEST Also produces industrial finishes used in Electrical Transformers, Steel structures--such as scaffolding, Steel Pipes & Steelworks, Metal Barrels, Wood and Metal finishes, and various other industries. Our Industrial Finishes range includes Zinc Chromate, Epoxy, PU, Quick-dry and melamine-based Alkyds, NC, Wood stains, Bitumen, & Others.",
+        "images": [
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/industrial_finishes_01.jpg",
+            "alt": "Industrial Finish 1"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/industrial_finishes_02.jpg",
+            "alt": "Industrial Finish 2"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/industrial_finishes_03.jpg",
+            "alt": "Industrial Finish 3"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/industrial_finishes_04.jpg",
+            "alt": "Industrial Finish 4"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/industrial_finishes_05.jpg",
+            "alt": "Industrial Finish 5"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/industrial_finishes_06.jpg",
+            "alt": "Industrial Finish 6"
+          }
+        ]
+      },
+      "CanCoatings": {
+        "title": "Can Coatings",
+        "description": "UNIVEST is a leading supplier of precision can coatings, bringing solutions that deliver lower costs and enhanced product quality into all of your metal cans manufacturing operations. Meeting the needs of our valued clients is our top priority. We customize our solutions to optimize our clients’ processes and specific requirements. Reduced material costs and improved overall efficiency has been achieved by many of our valued clients. Our products include: Pigmented Buff, Lacquer, Gold Lacquer, Side-strip Lacquer, Clear Lacquer, White Basecoat, Over-printed Varnish & Thinners are widely used for the protection, performance and decoration of metal cans such as:\n *Industrial packaging, *Caps and closures, *Beverage cans, *Promotional and specialty packaging",
+        "images": [
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/cancoatings_01.jpg",
+            "alt": "Industrial Finish 1"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/cancoatings_02.jpg",
+            "alt": "Industrial Finish 2"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/cancoatings_03.jpg",
+            "alt": "Industrial Finish 3"
+          }
+        ]
+      },
+      "CoilCoatings": {
+        "title": "Coil Coatings",
+        "description": "UNIVEST coil coatings strike a perfect balance between beauty and protection. From metal roofing and wall panels, to HVAC ducts & equipment; from transportation to general industrial products, our coatings are engineered to withstand the most rigorous residential, commercial, and industrial settings, as well severe environmental conditions. We also offer environmentally-friendly Lead-Free Coil Coatings. UNIVEST coil coatings are recognized for their performance & durability in architectural metal coatings for over 45 years. With an exceptional coil coatings range, coupled with the industry’s largest color library, color capabilities and special effect finishes, we are constantly expanding our clients' options.",
+        "images": [
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/coilcoatings_01.jpg",
+            "alt": "Industrial Finish 1"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/coilcoatings_02.jpg",
+            "alt": "Industrial Finish 2"
+          }
+        ]
+      },
+      "Adhesives": {
+        "title": "Stik-Tite",
+        "description": "UNIVEST's conception to develop brand Stik-Tite was the growing market of Adhesive. Stik-Tite is leading synthetic Adhesive with excellent flow and strong bonding properties for lamination, packaging and other Industries. Stik-Tite has high quality product range for wood and paper Industries that suite all Industrial segments. Besides having a established brand, innovation in adhesive field continues to the present day research and development",
+        "images": [
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/stiketite_01.jpg",
+            "alt": "Industrial Finish 1"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/stiketite_02.jpg",
+            "alt": "Industrial Finish 1"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/stiketite_03.jpg",
+            "alt": "Industrial Finish 1"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/stiketite_04.jpg",
+            "alt": "Industrial Finish 1"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/stiketite_05.jpg",
+            "alt": "Industrial Finish 1"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/stiketite_06.jpg",
+            "alt": "Industrial Finish 1"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/stiketite_07.jpg",
+            "alt": "Industrial Finish 1"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/stiketite_08.jpg",
+            "alt": "Industrial Finish 1"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/stiketite_09.jpg",
+            "alt": "Industrial Finish 1"
+          },
+          {
+            "url": "https://mypubblicbucket.s3.ap-south-1.amazonaws.com/stiketite_10.jpg",
+            "alt": "Industrial Finish 1"
+          }
+        ]
+      }
+    }
+  },
+  "ProductCataloguePage": {
+    "title": {
+      "first": "View Our",
+      "second": "Product",
+      "third": "Catalogues"
+    },
+    "subTitle": "Explore a wide range of innovative, high-quality products designed to meet every need with excellence."
+  },
+  "BlogPage": {
+    "title": "Read our Blogs",
+    "subTitle": "Stay updated with the latest insights, trends, and stories from our experts.",
+    "backToBlog": "← Back"
+  },
+  "TermsAndConditionsPage": {
+    "termsAndCondition": "Terms and Conditions",
+    "terms": [
+      {
+        "section": "OFFER, CONFIRMATION OR AGREEMENT",
+        "content": "These terms and conditions of commercial sale of United IndustrialInvestments Company Limited (the “Terms and Conditions”) apply to andform an integral part of all quotations and offers made by UnitedIndustrial Investments Company Limited (“UNIVEST”), all acceptances,acknowledgements and confirmations by UNIVEST of any orders by Buyerand any agreements (“Agreements”) regarding the sale by UNIVEST andpurchase by Buyer of goods and services (“Products”), unless and to theextent UNIVEST explicitly agrees otherwise.Any terms and conditions set forth on any document or documentsissued by Buyer either before or after issuance of any document byUNIVEST setting forth or referring to these Terms and Conditions arehereby explicitly rejected and disregarded by UNIVEST, and any suchterms shall be wholly inapplicable to any sale made by UNIVEST to Buyerand shall not be binding in any way on UNIVEST. UNIVEST’s offers areopen for acceptance within the period stated by UNIVEST in the offer or,when no period is stated, within thirty (30) days from the date of theoffer, but any offer may be withdrawn or revoked by UNIVEST at any timeprior to the receipt by UNIVEST of Buyer’s acceptance thereof."
+      },
+      {
+        "section": "PRICING",
+        "content": "Prices in any offer, confirmation or Agreement are in Saudi Riyals, basedon delivery Ex Works (INCOTERMS latest version) at UNIVEST Riyadhwarehouse, unless agreed otherwise in writing between Buyer andUNIVEST and do not include any taxes, duties or similar levies, now orhereafter enacted, applicable to the Products or any other expenses.UNIVEST will add taxes, duties and similar levies to the sales price whereUNIVEST is required or enabled by law to pay or collect them includingthe Value Added Tax (VAT) and these will be paid by Buyer together withthe price."
+      },
+      {
+        "section": "PAYMENT",
+        "content": "a) Unless agreed otherwise between UNIVEST and Buyer in writing, UNIVEST may invoice Buyer for the price of the Products delivered upondelivery of the Products in accordance with the applicable INCOTERM. Payment terms 20% down payment and 80% by Letter of Credit (LC) within 90 days maximum from date of invoice unless agreed otherwise between UNIVEST and Buyer in writing. All payments shall be made to thedesignated UNIVEST address. If deliveries are made in installments, eachinstallment may be separately invoiced and shall be paid for when due.No discount is allowed for early payment unless agreed to in writing byUNIVEST.\nb) All deliveries of Products agreed to by UNIVEST shall at all times besubject to credit approval of UNIVEST. If, in UNIVEST’s judgment, Buyer’sfinancial condition at any time does not justify production or delivery ofProducts on the above payment terms, UNIVEST may require full orpartial payment in advance or other payment terms as a condition todelivery, and UNIVEST may suspend, delay or cancel any credit, deliveryor any other performance by UNIVEST.\nc) In the event of any default by Buyer in the payment of any fees orcharges due, or any other default by Buyer, UNIVEST shall have the rightto refuse performance and/or delivery of any Products until payments arebrought current and UNIVEST may suspend, delay or cancel any credit,delivery or any other performance by UNIVEST. Such right shall be inaddition to, and not in lieu of, any other rights and remedies availableunder the Agreement or at law."
+      },
+      {
+        "section": "DELIVERY AND QUANTITIES",
+        "content": "a) Products shall be delivered Ex Works (EXW) (INCOTERMS latestversion) at UNIVEST Riyadh warehouse as designated by UNIVEST, unlessotherwise agreed in writing. UNIVEST can still deliver the products tocustomers’ premises at cost as stated in UNIVEST relevant quotations.b) Delivery dates communicated or acknowledged by UNIVEST areapproximate only, and UNIVEST shall not be liable for, nor shall UNIVESTbe in breach of its obligations to Buyer, for any delivery made within areasonable time before or after the communicated delivery date.UNIVEST agrees to use commercially reasonable efforts to meet thedelivery dates communicated or acknowledged by it on the condition thatBuyer provides all necessary order and delivery information sufficientlyprior to the such delivery date.c) If the buyer has an overdue payment, UNIVEST would not be able tosupply the delivery as per agreed schedule till the buyer clears the overduepayment and delivery schedule shall be extended accordingly.d) The Buyer can request to hold the products for a maximum of threemonths from the agreed delivery date. Any additional period shall becharged to customer as per written notice from UNIVEST.e) Buyer will give UNIVEST written notice of failure to deliver and thirty(30) days within which to cure. If UNIVEST does not deliver within suchthirty (30) days period, Buyer's sole and exclusive remedy is to cancel theaffected and undelivered portions of the related Agreement.f) Title in the Products shall pass to Buyer upon payment in full of thepurchase price, including any expenses in respect thereof and (to theextent permitted by applicable Law), payment in full of any other ProductsBuyer has ordered and/or payment of any claim in connection with orarising out of the Agreement. Until title in the Products has passed toBuyer, Buyer shall not assimilate, transfer or pledge any of the Products, orgrant any right or title in the Products to any third party, except in the eventsuch right or title is granted in normal course of business. Buyer shallensure that the Products remain identifiable as Products obtained fromUNIVEST. Buyer shall at all times grant UNIVEST (or its representative) freeaccess to the location where Buyer has stored the Products. In the eventBuyer does not fulfill its payment obligations towards UNIVEST, or givesreason to believe that it will not fulfill any or part of its paymentobligations, Buyer is obliged at UNIVEST’s request to return to UNIVEST, atBuyer’s cost, the Products in which the title has not yet passed and Buyeragrees to fully cooperate with UNIVEST in order to enable UNIVEST (or itsrepresentative) to collect its Products. Risk of loss in the Products shall passto Buyer upon UNIVEST's delivery in accordance with the applicableINCOTERMS.g) If Buyer fails to take delivery of Products ordered, then UNIVEST maydeliver the Products in consignment at Buyer’s cost.h) In the event UNIVEST’s production is curtailed for any reason,UNIVEST shall have the right to allocate its available production andProducts, in its sole discretion, among its various customers and as a resultmay sell and deliver to Buyer fewer Products than specified in theAgreement, as the case may be, without being responsible or liable toBuyer for any damage resulting therefrom."
+      },
+      {
+        "section": "FORCE MAJEURE",
+        "content": "UNIVEST shall not be liable for any failure or delay in performance if:I. such failure or delay results from interruptions in the Productmanufacturing process; orII. Such failure or delay is caused by Force Majeure as defined belowand/or by (case) law.In case of such a failure as set forth above, the performance of the relevantpart(s) of the Agreement will be suspended for the period such failurecontinues, without UNIVEST being responsible or liable to Buyer for anydamage resulting therefrom.The expression \"Force Majeure\" shall mean and include anycircumstances or occurrences beyond UNIVEST's reasonable control -whether or not foreseeable at the time of the Agreement - as a result ofwhich UNIVEST cannot reasonably be required to execute its obligationsincluding force majeure and/or default by one of UNIVEST’s suppliers. Inthe event that the Force Majeure extends for a period of three (3)consecutive months (or in the event that the delay is reasonably expectedby UNIVEST to extend for a period of three (3) consecutive months),UNIVEST shall be entitled to cancel all or any part of the Agreementwithout any liability towards Buyer."
+      },
+      {
+        "section": "RIGHTS IN DOCUMENTATION AND INTELLECTUAL PROPERTY",
+        "content": "Subject to the provisions set forth herein, the sale by UNIVEST of anygoods implies the non-exclusive and non-transferable limited license toBuyer under any of UNIVEST’s and/or its affiliates’ intellectual propertyrights (\"UNIVEST's IPR\") used in the goods to use and resell the goods assold by UNIVEST to Buyer.To the extent that documentation is embedded in or delivered with anygoods sold by UNIVEST to Buyer, the sale of such goods shall notconstitute the transfer of ownership rights or title in documentation toBuyer, but, subject to the provisions set forth herein, shall only imply anon-exclusive and non-transferable license to Buyer under UNIVEST IPRused in the documentation in conjunction with and as embedded in ordelivered with the goods as supplied by UNIVEST to Buyer.Notwithstanding anything to the contrary herein, these Terms andConditions shall not be construed as conferring any right, license orimmunity, either directly or by implication, estoppel or otherwise toBuyer or any third party under any UNIVEST IPR or intellectual propertyrights of any third party other than explicitly granted under these Terms"
+      },
+      {
+        "section": "LIMITED WARRANTY AND DISCLAIMER",
+        "content": "a) UNIVEST warrants that under normal use in accordance with theapplicable product sheet provided by UNIVEST, the Products shall, at thetime of delivery to Buyer and for a period of twelve (12) months from thedate of delivery (or such other period as may be agreed upon in writingby the parties, or as communicated in writing at sale by UNIVEST, be freefrom defects in material and shall substantially conform to UNIVEST’sspecifications for such Product, or such other specifications as UNIVESThas agreed to in writing, as applicable. Labor costs are excluded from thiswarranty. UNIVEST’s sole and exclusive obligation, and Buyer’s sole andexclusive right, with respect to claims under this warranty shall belimited, at UNIVEST’s option, to (1) provide a replacement of thedefective or non-conforming Product or (2) to an appropriate credit forthe purchase price thereof. UNIVEST will have a reasonable time toreplace or credit. UNIVEST is entitled at its option to replace the defectiveor non-conforming Product(s) with a product that is equivalent orcomparable in specifications not affecting the functionality of the agreedProduct(s). The non-conforming or defective Products shall becomeUNIVEST's property as soon as they have been replaced or credited.b) Buyer may ship Products returned under warranty to UNIVEST’sdesignated facility only in conformance with UNIVEST’s then-currentreturn material authorization policy. Where a warranty claim is justified,UNIVEST will pay for freight expenses. Buyer shall pay for returnedproducts that are not found to be defective or non-conforming togetherwith the freight, testing and handling costs associated therewith.c) Notwithstanding the foregoing, UNIVEST shall have no obligationsunder warranty if the alleged defect or non-conformance is found to haveoccurred as a result of environmental or stress testing, misuse, use otherthan as set forth in the applicable product sheet provided by UNIVEST,improper application, neglect, or accident, or as a result of improperrepair, touch up, adjustment, modification, storage, transportation orimproper handling.d) Subject to the applicable mandatory law, the express warranty grantedabove shall extend directly to Buyer only and not to Buyer’s customers,agents or representatives and is in lieu of all other warranties, whetherexpress or implied, including without limitation any implied warranties offitness for a particular purpose, merchantability, or non-infringement ofintellectual property rights. All other warranties are hereby specificallydisclaimed by UNIVEST.e) Subject to the exclusions and limitations set forth in Section 9 of theTerms and Conditions, the foregoing states the entire liability of UNIVESTand its affiliates in connection with defective or non-conforming Productssupplied hereunder."
+      },
+      {
+        "section": "INTELLECTUAL PROPERTY RIGHTS INDEMNITY",
+        "content": "a) UNIVEST, at its sole expense, shall: (i) defend any legal proceedingbrought by a third party against Buyer to the extent that the proceedingincludes a claim that any Product as furnished by UNIVEST under anAgreement directly infringes the claimant’s patent, copyright, trademark,or trade secret; and (ii) hold Buyer harmless against damages and costsawarded by final judgment in such proceeding to the extent directly andsolely attributable to such infringement.b) UNIVEST shall have no obligation or liability to Buyer under Section(a) ifUNIVEST is not: (i) promptly notified in writing of any such claim; (ii) giventhe sole right to control and direct the investigation, preparation, defenseand settlement of such claim, including the selection of counsel; and (iii)given full reasonable assistance and cooperation by Buyer in suchinvestigation, preparation, settlement and defense;(1) If the claim is made after a period of three (3) years from the date ofdelivery of the Product.(2) to the extent that any such claim arises from: (i) modification of theProduct If the claim of infringement would have been avoided by use ofthe unmodified Product; or (ii) Design, specifications or instructionsfurnished by Buyer;(3) to the extent the claim is based directly or indirectly upon the quantityor value of products manufactured by means of the Product or upon thefrequency of use or the amount of use of the Product irrespective ofwhether such claim alleges that the Product as such, or its use, infringesor contributes to the infringement of any intellectual property rights of theclaimant;(4) for unauthorized use or distribution of the Product or use beyond thespecifications of the Product;(5) to the extent any such claim arises from Buyer's manufacture, use,sale, offer for sale, importation or other disposition or promotion of theProduct after UNIVEST’s notice to Buyer that Buyer should cease any suchactivity, provided such notice shall only be given if the Product is, or inUNIVEST’s opinion is likely to become, the subject of such a claim ofinfringement;(6) for any costs or expenses incurred by Buyer without UNIVEST’s priorwritten consent;(7) to the extent any such claim arises from any infringement or allegedinfringement of third party's intellectual property rights covering astandard set by a standard setting body and/or agreed between at leasttwo companies,(8) for infringement of any third party's intellectual property rightscovering the manufacture, testing or application of any assembly, circuit,combination, method or process in which the Product may have beenused, or(9) for infringement of any third party's intellectual property rights withrespect to which UNIVEST or any of its affiliates has informed Buyer or haspublished (in a datasheet or other specifications concerning the Productor elsewhere) a statement, that a separate license has to be obtained.For such claims of infringements referred to in this Section 8(b), Buyer shallindemnify UNIVEST and its affiliates against and hold them harmless fromany damages or costs arising from or connected with such claims and shallreimburse all costs incurred by UNIVEST and its affiliates in defending anyclaim, demand, suit or proceeding for such infringement, providedUNIVEST gives Buyer prompt notice in writing of any such suit orproceeding for infringement.c) If any Product is, or in UNIVEST’s’ opinion is likely to become, the subjectof a claim of infringement as referred to under Section 8 (a) above or ifUNIVEST receives from a third party claiming infringement of third partyIPR in relation to any of the Products, UNIVEST shall have the right, withoutobligation or liability and at its sole option, to: (i) procure for Buyer theright to continue to use or sell the Product; (ii) provide replacementProduct with a non-infringing product, or (iii) modify the Product in such away as to make the modified Product non-infringing; or (iv) repurchasesuch Product from the Buyer for the initial price paid by Buyer lessreasonable depreciation; or (v) suspend or discontinue supplies to Buyerof the Products or parts to which such notice relates or (vi) terminate anyAgreement to the extent related to such Product.d) Subject to the exclusions and limitations set forth in Section 9 of theTerms and Conditions, the foregoing states UNIVEST’s entire liability andobligation to Buyer and Buyer’s sole remedy with respect to any actual oralleged infringement of any intellectual property rights or any otherproprietary rights of any kind."
+      },
+      {
+        "section": "LIMITATION OF LIABILITY",
+        "content": "a) UNIVEST shall not be liable for any lost profits, lost savings, loss ofreputation, loss of goodwill, indirect incidental, punitive, special orconsequential damages arising of out of in connection with theagreement or the sale of any products or services by UNIVEST or the usethereof whether or not such damage are based on tort, warranty,contract or any other legal theory - even if UNIVEST has been advised, oris aware, of the possibility of such damages.b) UNIVEST’s aggregate two cumulative liability towards buyer under anyagreement shall not exceed an amount of ten percent (10%) of therelated agreement.c) Any Buyer’s claim for damages must be brought by Buyer within thirty(30) days of the date of the invoice giving rise to any such claim, and anylawsuit relative to any such claim must be filed within one (1) year of thedate of the claim. Any claims that have been brought or filed not inaccordance with the preceding sentence are null and void.d) Unless otherwise stated, UNIVEST reserves the right to alter or phaseout the Paint products and/or components without prior notice andwould propose alternative product with the same performance.e) The limitations and exclusions set forth above in this Section 9 shallapply only to the extent permitted by applicable mandatory law."
+      },
+      {
+        "section": "CANCELLATION AND RETURNS OF ORDERS",
+        "content": "a) Cancellation of confirmed orders or returns of sold products will notbe acceptable. However, in exceptional cases where the cancellation orreturn is inevitable, the Buyer shall be obliged to pay cancellation/returnfees amounting to 15% of the order value or 15% of the cancelled portionthereof.b) Cancellation or returns of special Paint products modified as perBuyer’s request shall be studied on a case-to-case basis to assess thepossibility of accepting back the products into stock and partially refundthe Buyer.c) Returns shall be considered for acceptance only for products whichare in good condition, within the expiry date and with original packing,otherwise the Buyer shall bear any additional costs for repair and/orrepacking."
+      },
+      {
+        "section": "CONFIDENTIALITY",
+        "content": "Buyer acknowledges that all technical, commercial and financial data disclosed to Buyer by UNIVEST and/or its affiliates is the confidential information of UNIVEST and/or its affiliates. Buyer shall not disclose any such confidential information to any third party and shall not use any such confidential information for any purpose other than as agreed by the parties and in conformance with the purchase transaction contemplated herein."
+      },
+      {
+        "section": "EXPORT/IMPORT CONTROLS",
+        "content": "Buyer understands that certain transactions of UNIVEST are subject toexport control laws and regulations, including but not limited to the UN,EU and the USA export control laws and regulations (“ExportRegulations”), which prohibit export or diversion of certain products andtechnology to certain countries. Any and all obligations of UNIVEST toexport, re-export or transfer Products as well as any technical assistance,training, investments, financial assistance, financing and brokering will besubject in all respects to such Export Regulations and will from time totime govern the license and delivery of Products and technology abroadby persons subject to the jurisdiction of the relevant authoritiesresponsible for such Export Regulations. If the delivery of products,services and/or documentation is subject to the granting of an export orimport license by certain governmental authorities or otherwiserestricted or prohibited due to export/import control regulations,UNIVEST may suspend its obligations and the Buyer's/end-user's rightsuntil such license is granted or for the duration of such restrictions orprohibitions. Furthermore, UNIVEST may even terminate the relevantorder in all cases without incurring any liability towards the Buyer or end-user.Buyer warrants that it will comply in all respects with the export, re-exportand transfer restrictions set forth in such Export Regulations or in exportlicenses (if any) for every Product supplied to Buyer. Buyer accepts theresponsibility to impose all export control restrictions to any third party ifthe items are transferred or re- exported to third parties. Buyer shall takeall actions that may be reasonably necessary to ensure that nocustomer/purchaser or end-user contravenes such Export Regulations.Buyer shall indemnify UNIVEST against any and all direct, indirect andpunitive damages, loss, costs (including attorney’s fees and costs) andother liability arising from claims resulting from Buyer's or its customers’breach or non-compliance with this article.Buyer acknowledges that the obligations contained in this Agreement shallsurvive the termination of any agreement of other arrangement underwhich the products was provided to Buyer. In addition, in the event of anyconflict in the terms provided in this Agreement with any other documententered into between Buyer and UNIVEST, Buyer understands that theterms of this Agreement shall control and be binding upon Buyer."
+      },
+      {
+        "section": "ASSIGNMENT AND SETOFF",
+        "content": "Buyer shall not assign any rights or obligations under the Agreement without the prior written consent of UNIVEST. Buyer shall have no right to withhold or reduce any payments or to offset existing and future claims against any payments due for Products sold under the Agreement or under any other agreement that Buyer may have with UNIVEST or any of its affiliates may have and agrees to pay the amounts hereunder regardless of any claimed offset which may be asserted by Buyer or on its behalf."
+      },
+      {
+        "section": "ANTI BRIBERY",
+        "content": "Buyer agrees that it now and in future shall comply with national law onprevention of bribery, as well as any other law transforming fromratification of the OECD Convention on Combating Bribery of ForeignPublic Officials in International Business Transactions (including the USForeign Corrupt Practices Act). In general, the law makes it illegal to bribeor make a corrupt payment to an Official for the purpose of obtaining orretaining business, directing business to any person, or securing anyimproper advantage.Buyer’s failure to comply with any provision of this section is grounds forimmediate termination of any Agreement by UNIVEST (or its respectiveaffiliate(s)), without UNIVEST’s incurring any liability towards Buyer. Inthe event of such termination, (i) UNIVEST shall be under no obligationto supply any Product to Buyer, (ii) Buyer shall be responsible for andindemnify UNIVEST for any damages, claims, penalties or other losses(including attorneys’ fees) that may be asserted against or incurred byUNIVEST as a result of Buyer’s breach of this section; and (iii) UNIVESTshall be entitled to any other remedies available at law or in equity. Theterms and conditions of this section shall survive any expiration ortermination of this Agreement.UNIVEST will only do business with those companies that respect thelaw and adhere to ethical standards and principles. Should UNIVESTreceive any information to the contrary,UNIVEST will inform and Buyer agrees to cooperate and providewhatever information is necessary to allow UNIVEST to decide whetherthere is any basis to any allegation received and whether the Agreementshould continue. Such information includes, but is not limited to, books,records, documents, or other files."
+      },
+      {
+        "section": "GOVERNING LAW AND FORUM",
+        "content": "All offers, confirmations and Agreements are governed by and construed in accordance with the laws of the Kingdom of Saudi Arabia. All disputes arising out of or in connection with any Agreement shall first be attempted by Buyer and UNIVEST to be settled through consultation and negotiation in good faith in a spirit of mutual cooperation. All disputes which cannot be resolved amicably shall be submitted to the exclusive jurisdiction of the competent courts of Riyadh, Kingdom of Saudi Arabia."
+      },
+      {
+        "section": "BREACH AND TERMINATION",
+        "content": "Without prejudice to any rights or remedies UNIVEST may have under theAgreement or at law, UNIVEST may, by written notice to Buyer, terminatewith immediate effect the Agreement or any part thereof without anyliability whatsoever, if:(a) Buyer violates or breaches any of the provisions of the Agreement;(b) any proceedings in insolvency, bankruptcy (including reorganization)liquidation or winding up are instituted against Buyer, whether filed orinstituted by Buyer, voluntary or involuntary, a trustee or receiver isappointed over Buyer, or any assignment is made for the benefit ofcreditors of Buyer; or(c) The control or ownership of Buyer changes.(d) Upon occurrence of any of the events referred to above, all paymentsto be made by Buyer under the Agreement shall become immediately dueand payable. In the event of cancellation, termination or expiration of anAgreement, the terms and conditions destined to survive suchcancellation, termination or expiration shall so survive."
+      },
+      {
+        "section": "ORDER OF PRECEDENCE",
+        "content": "These Terms and Conditions of Commercial Sale shall have precedence andbe applicable to all requests for quotations, purchase orders or otheragreements between UNIVEST and second parties and shall beincorporated by reference in any PO or agreement unless expressly waivedin writing. The conclusion and coming into effect of any PO or agreementfor Sales Activities (either through the execution of a Project or issuance ofa Purchase Order) is subject to the condition precedent of inclusion of therespective Terms and Conditions of Commercial Sale and, whereapplicable, the prior written approval of UNIVEST."
+      }
+    ]
+  },
+  "PrivacyPolicyPage": {
+    "privacyPolicy": "Privacy Policy",
+    "policies": [
+      {
+        "section": "Introduction and Scope",
+        "points": [
+          "This Privacy Policy explains how Univest Paint Saudi ('we', 'us', or 'our') collects, uses, and protects the personal data of visitors to our website.",
+          "We are committed to safeguarding your privacy and providing a transparent overview of our data practices.",
+          "This policy applies exclusively to univest.com.sa and covers all interactions you have with our website."
+        ]
+      },
+      {
+        "section": "Definitions",
+        "points": [
+          "Personal Data: Refers to your name, email address, and phone number.",
+          "Cookies: Small text files stored on your device to help us understand usage patterns and enhance your experience.",
+          "Location Data: Geographical information derived from your device’s IP address or provided explicitly by you (only with permission)."
+        ]
+      },
+      {
+        "section": "Information We Collect",
+        "points": [
+          "Personal Identification Information: Name, Email Address, and Phone Number.",
+          "Cookies and Tracking Data: Automatically collected data such as browser type and user preferences.",
+          "Location Data (Optional): Geographic location information collected only if you grant permission."
+        ]
+      },
+      {
+        "section": "Methods of Data Collection",
+        "points": [
+          "Direct Interactions: Information provided when you fill out forms on the website.",
+          "Automated Technologies: Cookies and similar tracking technologies that record non-identifiable data.",
+          "Consent-Based Collection: Location data is collected only after explicit permission is provided."
+        ]
+      },
+      {
+        "section": "Use of Collected Information",
+        "points": [
+          "Service Enhancement: To respond to inquiries, provide customer support, and improve our website content.",
+          "Communication: To send updates, newsletters, or responses related to your queries, if you opt in.",
+          "Personalization: To tailor your browsing experience and ensure content is relevant.",
+          "Security and Compliance: To safeguard our website and meet legal or regulatory obligations."
+        ]
+      },
+      {
+        "section": "Cookies and Tracking Technologies",
+        "points": [
+          "Usage of Cookies: We use cookies to remember your preferences and track basic site usage.",
+          "User Controls: You can manage or disable cookies via your browser settings, although this may affect website functionality.",
+          "Third-Party Cookies: We do not use third-party cookies beyond those necessary for core functionality."
+        ]
+      },
+      {
+        "section": "Location Data Specifics",
+        "points": [
+          "Optional Nature: Collection of your location data is entirely optional and occurs only after permission is granted.",
+          "Usage: Location data may be used to provide localized content or offers and to improve our understanding of user demographics.",
+          "Revocation of Consent: You may withdraw your consent for location data collection at any time."
+        ]
+      },
+      {
+        "section": "Data Sharing and Disclosure",
+        "points": [
+          "Internal Use Only: Your personal data is used solely for the purposes outlined in this policy.",
+          "Third-Party Disclosure: We do not share your personal data with third parties except as required by law or for business transfers under strict confidentiality.",
+          "No Unauthorized Selling: Your personal data is not sold or leased to external parties."
+        ]
+      },
+      {
+        "section": "Data Security Measures",
+        "points": [
+          "Encryption and Storage: We use standard security measures including encryption and secure data storage to protect your information.",
+          "Access Controls: Only authorized personnel have access to personal data on a need-to-know basis.",
+          "Regular Reviews: Our systems are periodically reviewed to maintain robust security and prevent unauthorized access."
+        ]
+      },
+      {
+        "section": "Data Retention and Deletion",
+        "points": [
+          "Retention Policy: Personal data is retained only as long as necessary to fulfill the purposes outlined or to meet legal requirements.",
+          "User Requests: You may request deletion or correction of your personal data by contacting us directly.",
+          "Automated Data: Data collected via cookies is retained according to industry standards and your browser’s settings."
+        ]
+      },
+      {
+        "section": "Your Rights and Choices",
+        "points": [
+          "Access and Correction: You have the right to request access to and correct any personal data we hold about you.",
+          "Opt-Out: You can opt out of receiving marketing communications and withdraw consent for optional data collection at any time.",
+          "Data Portability: Upon request, we may provide your personal data in a structured, commonly used format.",
+          "Contact for Concerns: For any concerns or requests regarding your personal data, please contact us."
+        ]
+      },
+      {
+        "section": "Policy Updates and Changes",
+        "points": [
+          "Review and Modification: This policy is periodically reviewed and may be updated to reflect changes in practices or regulatory requirements.",
+          "User Notification: Significant changes to the privacy policy will be communicated via email or a prominent notice on our website.",
+          "Continued Use: Continued use of our website constitutes acceptance of any changes made to this privacy policy."
+        ]
+      },
+      {
+        "section": "Contact Information",
+        "points": [
+          "For any questions, concerns, or requests regarding your personal data or this privacy policy, please contact us.",
+          "Email: info@univest.com.sa",
+          "Phone: 920006192",
+          "Address: New Industrial Area, Phase 3, Street 252, P.O. BOX: 7532, Riyadh 11472",
+          "Data Protection Officer: If applicable, contact details for our Data Protection Officer are provided."
+        ]
+      }
+    ]
+  },
+  "SocialResponsibiltyPage": {
+    "title": "Social Responsibility",
+    "subTitle": "Empowering communities through training, innovation, and sustainable initiatives.",
+    "data": [
+      {
+        "title": "Social Responsibility 1",
+        "content": "Our commitment to social responsibility drives us to make a positive impact in our communities and beyond. Through this initiative, we aim to address important social challenges and contribute to sustainable development. We believe that businesses have a responsibility to operate ethically and contribute to economic development while improving the quality of life of the workforce and their families as well as of the local community and society at large."
+      },
+      {
+        "title": "Social Responsibility 2",
+        "content": "We strive to integrate social responsibility into our core values by fostering inclusive growth, supporting education, and encouraging environmental sustainability. By collaborating with communities and stakeholders, we aim to create long-term positive change that enhances livelihoods and builds a better future for all."
+      },
+      {
+        "title": "Social Responsibility 2",
+        "content": "Nestled in the heart of Al-Rawda, Al-Salam Palace stands as a breathtaking testament to Saudi Arabia’s rich cultural and architectural heritage. Recently recognized as a national heritage site by the Saudi Ministry of Culture, this remarkable structure embodies a seamless blend of historical charm and architectural excellence. With its intricate design and historical significance, Al-Salam Palace offers visitors a rare opportunity to step back in time and experience the legacy of the Kingdom. Whether you're a passionate history enthusiast or simply someone who appreciates stunning landmarks, this palace is a must-visit destination. To make the experience even more immersive, visitors can scan a dedicated QR code placed at the site to access detailed information about the palace's past, its architectural evolution, and its role in Saudi Arabia’s heritage. By exploring Al-Salam Palace, you not only witness a piece of history but also engage with the nation’s ongoing efforts to preserve its cultural treasures for future generation"
+      }
+    ]
+  },
+  "FloatingMessage": [
+    "Hello There! Marhaba",
+    "Welcome to Univest.",
+    "We are live!"
+  ],
+  "Footer": {
+    "title": "© 2025 Univest All Rights Reserved",
+    "navItems": [
+      {
+        "heading": "Company",
+        "items": [
+          {
+            "title": "Our Brands",
+            "href": "/our-brand",
+            "redirect": false
+          },
+          {
+            "title": "About us",
+            "href": "/about-us",
+            "redirect": false
+          },
+          {
+            "title": "Contact us",
+            "href": "/contact-us",
+            "redirect": false
+          },
+          {
+            "title": "Social Responsibility",
+            "href": "/social-responsibility",
+            "redirect": false
+          }
+        ]
+      },
+      {
+        "heading": "Resources",
+        "items": [
+          {
+            "title": "Portfolio",
+            "href": "/portfolio",
+            "redirect": false
+          },
+          {
+            "title": "Catalogues",
+            "href": "/product-catalogue",
+            "redirect": false
+          },
+          {
+            "title": "Blogs",
+            "href": "/blog",
+            "redirect": false
+          },
+          {
+            "title": "Events",
+            "href": "/events",
+            "redirect": false
+          },
+          {
+            "title": "DIY and How to",
+            "href": "/how-to",
+            "redirect": false
+          },
+          {
+            "title": "Visualizer",
+            "href": "https://visualizer.univest.com.sa",
+            "redirect": true
+          }
+        ]
+      },
+      {
+        "heading": "Legal",
+        "items": [
+          {
+            "title": "Privacy Policy",
+            "href": "/privacy-policy",
+            "redirect": false
+          },
+          {
+            "title": "Terms and Conditions",
+            "href": "/terms-and-conditions",
+            "redirect": false
+          }
+        ]
+      }
+    ]
+  },
+  "CookieConsent": {
+    "content": "We use cookies to enhance your browsing experience.",
+    "link": "Read our Privacy Policy",
+    "button": "Accept"
+  },
+  "HeritagePopups": [
+    {
+      "id": "diyar",
+      "title": "Diyar – Colors That Shape Your Vibe",
+      "content": "Diyar offers premium wall paints with vibrant colors from six core families, plus new 'Moonlight' and 'Rich Earth' palettes for modern, elegant spaces...",
+      "button": "Explore DIYAR",
+      "image": "https://d33609liqwio9r.cloudfront.net/2025-05-21T07:33:28.318Z-diyar-vibes.jpeg",
+      "link": "/product-catalogue/diyar/"
+    },
+    {
+      "id": "heritage",
+      "title": "The Univest Heritage Landmark",
+      "content": "The Univest Heritage Building is a classic beauty that's been around for years, blending smart design with a rich sense of history and progress....",
+      "button": "Learn More",
+      "image": "/heritage_building.png",
+      "link": "/social-responsibility/?q=3"
+    }
+  ],
+  "DiyarPage": {
+    "Hero": {
+      "title": "DIYAR",
+      "subtitle": "Premium Wall Paint Colors",
+      "description": "The new concept of solid paints that transform your space with elegance at an affordable price",
+      "downloadCatalogButton": "Download Catalog",
+      "contactUsButton": "Contact Us"
+    },
+    "Introduction": {
+      "title": "DIYAR : Colors That Shape Your Vibe",
+      "description": "Welcome to DIYAR  — a signature collection of premium wall colors curated to reflect your personality, mood, and style. Inspired by nature, designed for modern interiors, and developed to suit the Middle Eastern lifestyle, DIYAR  offers a fresh approach to color."
+    },
+    "Tranquility": {
+      "title": "Tranquility and Serenity",
+      "description": "Your home transforms into a beautiful canvas that reshapes your mood and offers moments of comfort and peace. In the morning, sunlight floods your walls, reflecting a clarity that fills you with energy and vitality. By evening, your home becomes a haven, enveloping you in a sense of security and whispering that you've arrived at your favorite place in the world."
+    },
+    "Features": {
+      "title": "Why Choose DIYAR ?",
+      "features": [
+        {
+          "title": "Eco-Friendly Formula",
+          "description": "Our paints are environmentally conscious and safe for your home."
+        },
+        {
+          "title": "Low Odor & Easy Application",
+          "description": "Enjoy a pleasant painting experience with minimal smell and smooth application."
+        },
+        {
+          "title": "Smooth Finish & Long-Lasting",
+          "description": "Premium quality that ensures a beautiful finish that lasts for years."
+        },
+        {
+          "title": "Ideal for All Spaces",
+          "description": "Perfect for homes, offices, and commercial interiors of all types."
+        },
+        {
+          "title": "Wide Color Options",
+          "description": "Choose from over 250+ professionally curated shades across all color families."
+        },
+        {
+          "title": "High Color Retention",
+          "description": "Colors stay vibrant and true even after years of exposure to light and elements."
+        },
+        {
+          "title": "Quick Drying Time",
+          "description": "Less waiting time between coats for faster project completion."
+        }
+      ]
+    },
+    "SensoryExperience": {
+      "title": "Unique Sensory Experience",
+      "description": "A beautiful harmony among the details weaves a unique sensory experience, with an exceptional touch that caresses every corner of your space. It fills your home with magic and elegance that speaks to refined tastes, transforming it into a haven pulsating with creativity and offering a profound sense of relaxation."
+    },
+    "ColorFamilies": {
+      "title": "Discover Our Color Families",
+      "description": "Explore our carefully curated color families, each designed to create a unique atmosphere in your space.",
+      "families": [
+        {
+          "name": "Moonlight",
+          "description": "Soft whites, delicate greys, and elegant neutrals — perfect for calm, minimalist spaces."
+        },
+        {
+          "name": "Desert",
+          "description": "Warm earthy tones, beige, and terracotta hues for a natural, grounded feel."
+        },
+        {
+          "name": "Sunburst",
+          "description": "Bright yellows and glowing tones that capture light and energy."
+        },
+        {
+          "name": "Rosewood",
+          "description": "Rich burgundies, romantic maroons, and soft blush tones — ideal for bold yet graceful spaces."
+        },
+        {
+          "name": "Springtime",
+          "description": "Uplifting greens and botanicals for a vibrant, rejuvenated look."
+        },
+        {
+          "name": "Skyglow",
+          "description": "Cool tones of blue and turquoise, evoking peace and clarity."
+        },
+        {
+          "name": "Coralful",
+          "description": "Fresh pinks, lavender, and bold purples for a chic, modern aesthetic."
+        },
+        {
+          "name": "Earthy",
+          "description": "Dark wood, stone, and natural textures that bring warmth and elegance."
+        }
+      ]
+    },
+    "ProductShowcase": {
+      "title": "DIYAR Paint Collection",
+      "description": "A nature-inspired product that adds a magical and elegant touch to any space. Available in a wide range of colors and sizes, allowing you to choose the perfect fit for your space. Easy to apply, providing a classy natural look with excellent color retention.",
+      "downloadButton": "Download Full Catalog"
+    },
+    "CTA": {
+      "downloadCatalog": {
+        "title": "Download Our Full Color Catalog",
+        "description": "Explore over 250+ professionally curated shades across all color families.",
+        "diyarCatalogButton": "DIYAR Catalog",
+        "woodMetalCatalogButton": "Wood & Metal Catalog"
+      },
+      "talkToExperts": {
+        "title": "Talk to Our Color Experts",
+        "description": "Not sure which vibe suits your space? Our team can help you pick the perfect colors for your project.",
+        "contactButton": "Contact Our Experts"
+      }
+    },
+    "HowToApply": {
+      "title": "How to Apply",
+      "description": "Watch our tutorial videos to learn how to apply DIYAR  paint for the best results.",
+      "videoTitle": "How to Apply DIYAR  Paint"
+    },
+    "ContactUsForm": {
+      "title": "Get in Touch",
+      "subTitle": "Have questions or want to discuss a project? We'd love to hear from you. Fill out the form below and we'll get back to you within 24 hours.",
+      "card1": {
+        "title": "Send us a Message",
+        "description": "Fill out the form below and we'll respond as soon as possible.",
+        "firstName": "First Name",
+        "firstNamePlaceholder": "First Name",
+        "lastName": "Last Name",
+        "lastNamePlaceholder": "Last Name",
+        "email": "Email",
+        "emailPlaceholder": "Your Email",
+        "phone": "Phone",
+        "phonePlaceholder": "Phone Number",
+        "message": "Message",
+        "messagePlaceholder": "Message",
+        "send": "Send Message",
+        "sending": "Sending..."
+      },
+      "contactPage": {
+        "tollFree": "Toll Free",
+        "whatsapp": "Whatsapp",
+        "email": "Email",
+        "address": {
+          "title": "Address",
+          "address": "NEW INDUSTRIAL AREA, PHASE 3, STREET 252, P.O. BOX 7532, RIYADH 11472"
+        }
+      }
+    }
+  }
+}
