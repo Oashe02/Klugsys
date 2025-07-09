@@ -1,0 +1,22 @@
+{
+  "functions": {
+    "app/api/compliance/data-access.js": {
+      "maxDuration": 30
+    }
+  },
+  "regions": [
+    "fra1",
+    "dub1"
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    }
+  ]
+}

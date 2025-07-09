@@ -76,7 +76,6 @@ export const metadata: Metadata = {
   },
 };
 
-
 export function generateStaticParams() {
   return [{ locale: "en" }, { locale: "ar" }];
 }
@@ -98,11 +97,13 @@ export default async function RootLayout({
       suppressHydrationWarning
     >
       <head>
-
         <link rel="alternate" href="https://univest.com.sa/en" hrefLang="en" />
         <link rel="alternate" href="https://univest.com.sa/ar" hrefLang="ar" />
-        <link rel="alternate" href="https://univest.com.sa/en" hrefLang="x-default" />
-
+        <link
+          rel="alternate"
+          href="https://univest.com.sa/en"
+          hrefLang="x-default"
+        />
 
         {/* Organization Schema */}
         <Script
@@ -152,7 +153,8 @@ export default async function RootLayout({
               url: "https://univest.com.sa/en",
               potentialAction: {
                 "@type": "SearchAction",
-                target: "https://univest.com.sa/en/search?query={search_term_string}",
+                target:
+                  "https://univest.com.sa/en/search?query={search_term_string}",
                 "query-input": "required name=search_term_string",
               },
             }),
@@ -229,17 +231,6 @@ export default async function RootLayout({
           </ThemeProvider>
         </NextIntlClientProvider>
         <ScrollToTopButton />
-        <Script
-          id="microsoft-clarity-init"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `(function(c,l,a,r,i,t,y){
-              c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-              t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-              y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-            })(window, document, "clarity", "script", "r0ynm3p7z6");`,
-          }}
-        />
       </body>
     </html>
   );
