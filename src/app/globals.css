@@ -345,6 +345,7 @@ canvas {
     .cookie-consent-exit-active {
       transition: none;
     }
+
 /* Add this to your global CSS file or create a separate CSS module */
 
 /* Cookie Consent Toggle Styles */
@@ -513,3 +514,4 @@ canvas {
   }
 }
   }
+
