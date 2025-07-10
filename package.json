@@ -39,6 +39,8 @@
     "leva": "^0.10.0",
     "lucia": "^3.2.2",
     "lucide-react": "^0.474.0",
+    "mini-svg-data-uri": "^1.4.4",
+    "motion": "^12.23.3",
     "next": "14.2.23",
     "next-intl": "^3.26.3",
     "next-sitemap": "^4.2.3",
