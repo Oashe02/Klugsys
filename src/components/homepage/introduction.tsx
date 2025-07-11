@@ -21,6 +21,7 @@ export default function IntroductionSection() {
       title: "Beyond Simple Tools",
       description:
         "Enterprises need more than isolated applications. They need intelligent systems that can reason, plan, and execute multi-step tasks autonomously, combined with robust platforms to power all digital operations.",
+      image: "/assets/home/ai_intro_1.jpeg",
     },
   ];
 
@@ -29,6 +30,16 @@ export default function IntroductionSection() {
       title: "Complex & Immersive Integrations",
       description:
         "Enterprises need more than isolated applications. They need intelligent systems that can reason, plan, and execute multi-step tasks autonomously, combined with robust platforms to power all digital operations.",
+      image: "/assets/home/ai_intro_2.jpeg",
+    },
+  ];
+
+  const rightBottomCardData = [
+    {
+      title: " ROI-Driven Solutions",
+      description:
+        "The focus has shifted from technological novelty to financial impact. Every investment must demonstrate clear, quantifiable returns through enhanced productivity, reduced operational costs, and new revenue streams.",
+      image: "/assets/home/ai-circuit-bg.png",
     },
   ];
 
@@ -136,79 +147,5 @@ export default function IntroductionSection() {
         </div>
       </div>
     </section>
-  );
-}
-
-function AIROICard() {
-  const [isHovering, setIsHovering] = useState(false);
-
-  return (
-    <Lens
-      zoomFactor={2}
-      lensSize={180}
-      hovering={isHovering}
-      setHovering={setIsHovering}
-    >
-      <motion.div
-        whileHover={{
-          scale: 1.02,
-          y: -5,
-          transition: { duration: 0.3 },
-        }}
-        className="group relative h-64 w-full overflow-hidden rounded-2xl border border-gray-700/50 transition-all duration-300 hover:border-gray-600/70"
-      >
-        {/* Background Image */}
-        <div className="absolute inset-0">
-          <Image
-            src="/assets/home/ai-circuit-bg.png"
-            alt="AI Circuit Background"
-            fill
-            className="h-full w-full object-cover"
-          />
-          <div className="absolute inset-0"></div>
-        </div>
-
-        {/* Hover Overlay */}
-        <motion.div
-          className="absolute inset-0 bg-gradient-to-br from-blue-500/10 to-purple-500/10 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
-          initial={false}
-        />
-
-        {/* Content */}
-        <div className="relative left-1/3 z-10 flex h-full items-center p-8">
-          {/* Text Content */}
-          <div>
-            <motion.h3
-              className="mb-2 text-3xl font-semibold text-white"
-              initial={{ opacity: 0, x: 20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: 0.5 }}
-            >
-              ROI-Driven
-            </motion.h3>
-
-            <motion.p
-              className="text-2xl text-gray-200"
-              initial={{ opacity: 0, x: 20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ delay: 0.7 }}
-            >
-              Solutions
-            </motion.p>
-          </div>
-        </div>
-
-        {/* Border Effect */}
-        <div className="absolute inset-0 rounded-2xl border-2 border-transparent transition-colors duration-500 group-hover:border-blue-400/30"></div>
-
-        {/* Subtle glow effect */}
-        <motion.div
-          className="absolute inset-0 rounded-2xl bg-gradient-to-br from-blue-500/0 to-purple-500/0 transition-all duration-500 group-hover:from-blue-500/5 group-hover:to-purple-500/5"
-          whileHover={{
-            boxShadow: "0 20px 40px rgba(59, 130, 246, 0.1)",
-          }}
-        />
-      </motion.div>
-    </Lens>
   );
 }
