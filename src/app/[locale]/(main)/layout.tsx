@@ -8,12 +8,12 @@ export default function Localelayout({
   children: React.ReactNode;
 }) {
   return (
-    <>
+    <div className="bg-[#040711]">
       <Navbar />
       <main>{children}</main>
       <Footer />
       <CookieConsent />
-    </>
+    </div>
   );
 }
 export const dynamic = "force-static";

@@ -138,7 +138,7 @@ export const AIVoiceAssistant = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-black px-4 py-16">
+    <div className="min-h-screen bg-[#040711] px-4 py-16">
       <div className="mx-auto max-w-6xl">
         {/* Header Section */}
         <div className="mb-16 text-start">
