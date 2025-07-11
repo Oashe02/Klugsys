@@ -15,10 +15,10 @@ export function FeatureGrid({ features }: FeatureGridProps) {
     const pattern = [
       "medium",
       "small",
-      "medium",
       "small",
       "small",
-      "medium",
+      "small",
+      "small",
       "small",
       "small",
       "small",

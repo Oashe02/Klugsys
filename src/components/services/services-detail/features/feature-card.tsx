@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { ArrowRight, Sparkles } from "lucide-react";
+import { Meteors } from "../../ui/meteor";
 
 interface FeatureCardProps {
   feature: {
@@ -41,6 +42,7 @@ export function FeatureCard({ feature, index, size }: FeatureCardProps) {
     >
       <div className="relative h-full w-full overflow-hidden rounded-3xl border border-gray-800/50 bg-black backdrop-blur-sm">
         {/* Animated background gradient */}
+        <Meteors number={15} />
         <motion.div
           className="absolute inset-0 bg-gradient-to-br from-[#1E92FF]/10 to-[#C30EFF]/10 opacity-0 transition-opacity duration-700 group-hover:opacity-100"
           initial={false}
