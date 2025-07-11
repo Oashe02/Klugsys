@@ -19,9 +19,9 @@ export default function HeroSection() {
   const heroScale = useTransform(scrollYProgress, [0, 1], [1, 0.8]);
 
   return (
-    <div className="relative flex h-[90vh] items-center overflow-hidden bg-black">
+    <div className="relative flex h-[90vh] items-center overflow-hidden">
       {/* Video background */}
-      <div className="absolute inset-0 z-0">
+      <div className="pointer-events-none absolute inset-0 z-0">
         <VideoWithGradient />
       </div>
       {/* Background gradients - Right side */}

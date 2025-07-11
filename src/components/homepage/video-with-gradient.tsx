@@ -14,7 +14,7 @@ export default function VideoWithGradient() {
         Video Tag
       </video>
 
-      <div className="absolute inset-0 bg-gradient-to-br from-black/80 via-purple-600/30 to-purple-400/70 mix-blend-multiply"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-[#040711] via-[#ac26c4] to-[#aa0bff] mix-blend-multiply"></div>
 
       <div className="absolute inset-0 bg-gradient-to-r from-purple-800/60 to-black/90 mix-blend-overlay"></div>
     </div>
