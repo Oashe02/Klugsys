@@ -1,6 +1,6 @@
 "use client";
 import React, { useEffect, useRef, useState } from "react";
-import { useScroll } from "framer-motion";
+import { useScroll, useTransform } from "framer-motion"; // Added useTransform
 import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
@@ -83,6 +83,19 @@ export const AIVoiceAssistant = () => {
     container: ref,
     offset: ["start start", "end start"],
   });
+  
+  // Transform values for blur positions based on scroll progress
+  const purpleBlurPosition = useTransform(
+    scrollYProgress,
+    [0, 1],
+    ["0%", "270%"] // Move from top-left (0%) to bottom-left (270%)
+  );
+  
+  const blueBlurPosition = useTransform(
+    scrollYProgress,
+    [0, 1],
+    ["90%", "360%"] // Move from bottom-right (90%) to top-right (360%)
+  );
 
   useEffect(() => {
     const handleScroll = () => {
@@ -109,13 +122,46 @@ export const AIVoiceAssistant = () => {
     }
   }, []);
 
-  // Custom scrollbar logic
+  // Custom scrollbar logic - FIXED POSITIONING
   const handleScroll = () => {
     const el = scrollRef.current;
     if (!el) return;
-    const scrollRatio = el.scrollTop / (el.scrollHeight - el.clientHeight);
-    setThumbTop(scrollRatio * (el.clientHeight - 60)); // 60 = thumb height
+    
+    // If we're viewing the first card, force the thumb to the top
+    if (activeCard === 0) {
+      setThumbTop(0); // Set to exactly at the top
+    }
+    // If we're viewing the last card, force the thumb to the bottom
+    else if (activeCard === content.length - 1) {
+      setThumbTop(el.clientHeight - 30); // Thumb at bottom with correct offset
+    } 
+    // For middle cards, calculate position normally
+    else {
+      const scrollRatio = el.scrollTop / (el.scrollHeight - el.clientHeight);
+      setThumbTop(scrollRatio * (el.clientHeight - 30));
+    }
   };
+
+  // Scroll to appropriate position when activeCard changes
+  useEffect(() => {
+    const el = scrollRef.current;
+    if (!el) return;
+    
+    // For the last card, force scroll to bottom
+    if (activeCard === content.length - 1) {
+      // Short timeout to ensure the DOM has updated
+      setTimeout(() => {
+        if (sectionRefs.current[activeCard]) {
+          sectionRefs.current[activeCard]?.scrollIntoView({ 
+            behavior: 'smooth',
+            block: 'start'
+          });
+          // Force handleScroll to update thumb after scrolling
+          handleScroll();
+        }
+      }, 50);
+    }
+  }, [activeCard]);
 
   // Allow scroll to escape the box when at top or bottom
   const handleWheel = (e: React.WheelEvent<HTMLDivElement>) => {
@@ -133,12 +179,12 @@ export const AIVoiceAssistant = () => {
     const el = scrollRef.current;
     if (!el) return;
     el.addEventListener("scroll", handleScroll);
-    handleScroll();
+    handleScroll(); // Call this immediately
     return () => el.removeEventListener("scroll", handleScroll);
-  }, []);
+  }, [activeCard]); // Add activeCard as dependency so thumb updates when card changes
 
   return (
-    <div className="min-h-screen bg-black px-4 py-16">
+    <div className="min-h-screen bg-[#040711] px-4 py-16">
       <div className="mx-auto max-w-6xl">
         {/* Header Section */}
         <div className="mb-16 text-start">
@@ -158,6 +204,30 @@ export const AIVoiceAssistant = () => {
           className="relative rounded-2xl p-[2px]"
           style={{ background: "#1D1D1D" }}
         >
+          {/* Purple blur element - starts at top-left */}
+          <motion.div 
+            className="absolute w-64 h-64 rounded-full opacity-30 blur-3xl bg-purple-600 z-0"
+            style={{
+              top: "-5%",
+              left: "-5%",
+              rotate: useTransform(scrollYProgress, [0, 1], ["0deg", "270deg"]),
+              x: useTransform(scrollYProgress, [0, 0.5, 1], ["0%", "50%", "100%"]),
+              y: useTransform(scrollYProgress, [0, 0.5, 1], ["0%", "100%", "0%"]),
+            }}
+          />
+          
+          {/* Blue blur element - starts at bottom-right */}
+          <motion.div 
+            className="absolute w-64 h-64 rounded-full opacity-30 blur-3xl bg-blue-600 z-0"
+            style={{
+              bottom: "-5%",
+              right: "-5%",
+              rotate: useTransform(scrollYProgress, [0, 1], ["0deg", "270deg"]),
+              x: useTransform(scrollYProgress, [0, 0.5, 1], ["0%", "-50%", "-100%"]),
+              y: useTransform(scrollYProgress, [0, 0.5, 1], ["0%", "-100%", "0%"]),
+            }}
+          />
+          
           <motion.div
             className="relative flex h-[30rem] justify-center space-x-10 rounded-2xl p-10"
             ref={ref}
@@ -207,7 +277,7 @@ export const AIVoiceAssistant = () => {
                       </div>
 
                       {/* Title */}
-                      <h2 className="mb-4 text-2xl font-bold text-slate-100">
+                      <h2 className="mb-4 text-5xl w-[80%] font-bold text-slate-100">
                         {item.title}
                       </h2>
 
@@ -222,7 +292,7 @@ export const AIVoiceAssistant = () => {
                           initial={{ opacity: 0, y: 20 }}
                           animate={{ opacity: 1, y: 0 }}
                           transition={{ delay: 0.2 }}
-                          className="rounded-full border border-slate-600 bg-slate-800 px-6 py-2 text-sm font-medium text-white transition-colors hover:bg-slate-700"
+                          className="rounded-full border border-slate-200 bg-white px-6 py-2 text-sm font-medium text-black transition-colors hover:bg-gray-100"
                         >
                           View More
                         </motion.button>
@@ -230,8 +300,8 @@ export const AIVoiceAssistant = () => {
                     </div>
                   ))}
 
-                  {/* Static bottom padding to allow last card to center but not trap scroll */}
-                  <div className="pb-[80vh]" />
+                  {/* Smaller bottom padding */}
+                  <div className="pb-[20vh]" />
                 </div>
               </div>
             </div>

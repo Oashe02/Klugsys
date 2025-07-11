@@ -203,8 +203,7 @@ export default function CookieConsent() {
             exit={{ y: 100, opacity: 0 }}
             transition={{ type: "spring", stiffness: 300, damping: 30 }}
             className={cn(
-              "fixed bottom-4 left-4 right-4 z-50 mx-auto max-w-md sm:max-w-lg md:max-w-xl lg:max-w-2xl",
-              isHomepage && "sm:left-24",
+              "fixed bottom-4 left-4 right-0 z-50 max-w-md sm:max-w-lg md:max-w-xl lg:max-w-2xl",
             )}
           >
             <div className="relative overflow-hidden rounded-xl border border-border/50 bg-card/95 shadow-2xl backdrop-blur-xl">
