@@ -11,6 +11,7 @@ import {
   Globe,
   Zap,
 } from "lucide-react";
+import { Meteors } from "../../ui/meteor";
 
 interface TechCardProps {
   tech: string;
@@ -148,6 +149,7 @@ export function TechCard({ tech, index, size }: TechCardProps) {
         whileTap={{ scale: 0.95 }}
         className={`relative h-full cursor-pointer overflow-hidden rounded-2xl border border-gray-700/50 bg-gradient-to-br from-gray-900/90 to-gray-800/50 p-6 backdrop-blur-sm transition-all duration-300 group-hover:border-gray-600/70`}
       >
+        <Meteors number={10} />
         {/* Animated background gradient */}
         <motion.div
           className={`absolute inset-0 bg-gradient-to-br ${colors.gradient} opacity-0 transition-opacity duration-500 group-hover:opacity-100`}

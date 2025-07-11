@@ -3,9 +3,10 @@
 import type React from "react";
 
 import { motion, useScroll, useTransform } from "framer-motion";
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Clock, Zap } from "lucide-react";
+import { Lens } from "../ui/lens-effect";
 
 interface ServiceHeroProps {
   service: {
@@ -22,6 +23,7 @@ interface ServiceHeroProps {
 
 export function ServiceHero({ service, IconComponent }: ServiceHeroProps) {
   const heroRef = useRef<HTMLDivElement>(null);
+  const [isHovering, setIsHovering] = useState(false);
 
   const { scrollYProgress } = useScroll({
     target: heroRef,
@@ -110,25 +112,32 @@ export function ServiceHero({ service, IconComponent }: ServiceHeroProps) {
             </motion.button>
           </motion.div>
 
-          <motion.div
-            initial={{ opacity: 0, x: 50 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8, delay: 0.3 }}
-            className="relative"
+          <Lens
+            zoomFactor={2}
+            lensSize={180}
+            hovering={isHovering}
+            setHovering={setIsHovering}
           >
-            <motion.img
-              src={service.image}
-              alt={service.title}
-              className="h-96 w-full rounded-2xl object-cover shadow-2xl"
-              animate={{ y: [0, -20, 0] }}
-              transition={{
-                duration: 6,
-                repeat: Number.POSITIVE_INFINITY,
-                ease: "easeInOut",
-              }}
-            />
-            <div className="absolute inset-0 rounded-2xl bg-gradient-to-t from-[#040711]/50 to-transparent" />
-          </motion.div>
+            <motion.div
+              initial={{ opacity: 0, x: 50 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8, delay: 0.3 }}
+              className="relative"
+            >
+              <motion.img
+                src={service.image}
+                alt={service.title}
+                className="h-96 w-full rounded-2xl object-cover shadow-2xl"
+                animate={{ y: [0, -20, 0] }}
+                transition={{
+                  duration: 6,
+                  repeat: Number.POSITIVE_INFINITY,
+                  ease: "easeInOut",
+                }}
+              />
+              <div className="absolute inset-0 rounded-2xl bg-gradient-to-t from-[#040711]/50 to-transparent" />
+            </motion.div>
+          </Lens>
         </div>
       </div>
 

@@ -11,6 +11,7 @@ import {
   Award,
   Rocket,
 } from "lucide-react";
+import { Meteors } from "../../ui/meteor";
 
 interface BenefitCardProps {
   benefit: string;

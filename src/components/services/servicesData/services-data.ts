@@ -31,18 +31,14 @@ export const servicesData = [
       {
         title: "Multi-Agent Systems",
         description:
-          "Sophisticated agents that collaborate seamlessly with each other and integrate with your existing software to drive cohesive automation",
+          "Sophisticated agents that collaborate seamlessly with each other and integrate with your existing software to drive cohesive automation. These systems enable multiple AI agents to work in tandem, sharing data and coordinating tasks to handle complex, multi-faceted processes. By leveraging distributed intelligence, our agents ensure robust performance, fault tolerance, and adaptability across diverse enterprise environments, such as integrating with CRM, ERP, or IoT systems.",
       },
       {
         title: "Workflow Optimization",
         description:
           "Automating complex, multi-step workflows and enabling intelligent decision-making at enterprise scale",
       },
-      {
-        title: "Continuous Learning",
-        description:
-          "Advanced machine learning and reinforcement learning algorithms that enable agents to adapt dynamically to changing conditions",
-      },
+
       {
         title: "Custom Architecture",
         description:
@@ -110,7 +106,7 @@ export const servicesData = [
       {
         title: "On-Premises Deployment",
         description:
-          "Fully self-hosted AI solutions running on your own infrastructure for maximum control",
+          "Fully self-hosted AI solutions running on your own infrastructure for maximum control and data sovereignty. Our deployments are meticulously tailored to integrate with your existing hardware and software ecosystems, ensuring low-latency performance and compatibility with enterprise systems like ERP, CRM, or proprietary databases. We support air-gapped environments for highly sensitive operations, such as those in government, defense, or healthcare, and provide robust configuration options to optimize resource utilization while maintaining strict access controls and data isolation.",
       },
       {
         title: "Hybrid Cloud Integration",
@@ -120,12 +116,17 @@ export const servicesData = [
       {
         title: "Regulatory Compliance",
         description:
-          "Built-in compliance with GDPR, HIPAA, and other industry standards",
+          " We implement robust data governance frameworks, including audit trails, consent management, and data residency controls, to align with global and industry-specific regulations, enabling seamless operation in sectors like healthcare, finance, and public services.",
       },
       {
         title: "Advanced Security Protocols",
         description:
           "End-to-end encryption and secure data handling to protect sensitive information",
+      },
+      {
+        title: "Customizable Infrastructure",
+        description:
+          "Flexible infrastructure configurations that adapt to your specific hardware and network requirements, enabling optimized performance and scalability for on-premises AI deployments",
       },
     ],
     useCases: [
@@ -188,7 +189,7 @@ export const servicesData = [
       {
         title: "LLM Fine-Tuning",
         description:
-          "Customized state-of-the-art language models tailored to your domain and data",
+          "Customized state-of-the-art language models tailored to your specific domain and data, ensuring optimal performance for your unique use cases. We fine-tune models like GPT-4 or Claude using your proprietary datasets, industry-specific terminology, and contextual requirements to deliver highly accurate and relevant outputs. This process includes hyperparameter optimization, transfer learning, and continuous validation to align the model with your business objectives, such as personalized customer interactions or specialized content generation.",
       },
       {
         title: "RAG Architectures",
@@ -204,6 +205,11 @@ export const servicesData = [
         title: "Content Generation",
         description:
           "Automated creation of reports, summaries, and recommendations with high accuracy",
+      },
+      {
+        title: "Multi-Modal Integration",
+        description:
+          "Seamless incorporation of text, images, and other data types into LLM-driven solutions for enhanced versatility and richer outputs",
       },
     ],
     useCases: [
@@ -268,7 +274,7 @@ export const servicesData = [
       {
         title: "Strategic Use Case Identification",
         description:
-          "Pinpointing high-ROI AI applications tailored to your business needs",
+          "Pinpointing high-ROI AI applications tailored to your business needs through a comprehensive analysis of your operations, goals, and market dynamics. We collaborate with your leadership to assess processes, identify pain points, and prioritize use cases that deliver measurable value, such as automating repetitive tasks, enhancing customer experiences, or optimizing resource allocation. Our approach includes stakeholder workshops, feasibility studies, and ROI projections to ensure alignment with your strategic objectives.",
       },
       {
         title: "Phased Adoption Roadmaps",
@@ -284,6 +290,11 @@ export const servicesData = [
         title: "Change Management",
         description:
           "Strategies to align teams and culture for smooth technology integration",
+      },
+      {
+        title: "Performance Metrics Design",
+        description:
+          "Defining and implementing KPIs and metrics to measure AI initiative success and drive continuous improvement",
       },
     ],
     useCases: [
@@ -347,7 +358,7 @@ export const servicesData = [
       {
         title: "End-to-End Development",
         description:
-          "Comprehensive solutions covering front-end, back-end, and database development",
+          "Comprehensive solutions covering front-end, back-end, and database development to deliver fully integrated, high-performance software. Our team leverages modern frameworks like React, Angular, or Vue for dynamic front-end experiences, robust back-end technologies such as Node.js, Python, or .NET for efficient processing, and optimized SQL/NoSQL databases for reliable data management. We ensure seamless integration across all layers, enabling cohesive functionality that aligns with your business workflows and user expectations.",
       },
       {
         title: "User-Centric Design",
@@ -363,6 +374,11 @@ export const servicesData = [
         title: "DevOps Integration",
         description:
           "Best practices for seamless deployment, monitoring, and maintenance",
+      },
+      {
+        title: "API-Driven Development",
+        description:
+          "Building robust APIs to enable seamless integration with third-party services and future-proof extensibility",
       },
     ],
     useCases: [
@@ -430,7 +446,7 @@ export const servicesData = [
       {
         title: "Smart Contract Development",
         description:
-          "Custom smart contracts on platforms like Ethereum and Hyperledger for secure, automated transactions",
+          "Custom smart contracts on platforms like Ethereum and Hyperledger Fabric, designed for secure, automated transactions tailored to your business needs. We develop, test, and deploy smart contracts with robust logic to automate processes such as payments, escrow, or supply chain agreements, ensuring trust and efficiency. Our approach includes rigorous security audits, gas optimization for cost efficiency, and compatibility with your existing blockchain or enterprise systems, enabling seamless execution in decentralized environments.",
       },
       {
         title: "Consortium Ledgers",
@@ -446,6 +462,11 @@ export const servicesData = [
         title: "System Integration",
         description:
           "Seamless integration of blockchain solutions with existing enterprise systems and APIs",
+      },
+      {
+        title: "Decentralized Identity Management",
+        description:
+          "Secure, blockchain-based identity solutions for verifiable and privacy-preserving authentication across ecosystems",
       },
     ],
     useCases: [
@@ -510,7 +531,7 @@ export const servicesData = [
       {
         title: "Immersive VR Training",
         description:
-          "Virtual reality simulations for safe, hands-on practice in real-world scenarios",
+          "Virtual reality simulations for safe, hands-on practice in real-world scenarios, enabling employees to master complex tasks in a controlled, risk-free environment. Our VR training solutions replicate scenarios such as industrial equipment operation, medical procedures, or emergency response drills with high-fidelity visuals and interactive elements. These simulations enhance learning retention, improve skill development, and reduce training costs by minimizing the need for physical resources or real-world setups.",
       },
       {
         title: "Interactive AR Applications",
@@ -526,6 +547,11 @@ export const servicesData = [
         title: "Hardware Optimization",
         description:
           "Optimized experiences for VR headsets and mobile AR platforms",
+      },
+      {
+        title: "Real-Time Collaboration",
+        description:
+          "VR and AR environments that enable real-time, multi-user collaboration for remote teams and interactive design reviews",
       },
     ],
     useCases: [
@@ -591,7 +617,7 @@ export const servicesData = [
       {
         title: "Lean MVP Development",
         description:
-          "Building minimal, functional products to test core value propositions quickly",
+          "Building minimal, functional products to test core value propositions quickly and efficiently. We prioritize essential features that validate your business hypothesis, using agile methodologies to deliver a working prototype in weeks. Our process involves close collaboration with your team to define critical user stories, select optimal technologies (e.g., React, Node.js, or Python), and create a streamlined product that engages early adopters while minimizing development time and costs.",
       },
       {
         title: "Agile Development Practices",
@@ -607,6 +633,11 @@ export const servicesData = [
         title: "User Feedback Integration",
         description:
           "Instrumentation for collecting actionable usage data and insights",
+      },
+      {
+        title: "Rapid Iteration Support",
+        description:
+          "Tools and processes to quickly refine and enhance the MVP based on user feedback and market insights",
       },
     ],
     useCases: [
