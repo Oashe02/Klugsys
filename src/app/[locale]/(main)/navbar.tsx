@@ -1,12 +1,6 @@
 "use client";
 
 import { motion, useScroll, useMotionValueEvent } from "framer-motion";
-import { GetAQuoteButton } from "@/components/get-a-quote-button";
-import ChangeThemeButton from "@/components/change-theme-button";
-import { AnimatedNavItem } from "@/components/animated-nav-item";
-import ChangeLangButton from "@/components/change-lang-button";
-import { MobileNavbar } from "@/components/mobile-navbar";
-import Announcement from "@/components/announcement";
 import { Input } from "@/components/ui/input";
 import { usePathname } from "next/navigation";
 import type { LangType } from "@/types/lang";
@@ -17,11 +11,7 @@ import { useState } from "react";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 import { toast } from "sonner";
-import {
-  DYRUP_LOGO_1,
-  DYRUP_LOGO_2,
-  TRANSPARENT_LOGO_FOOTER,
-} from "@/lib/assests";
+
 import { Button } from "@/components/ui/button";
 
 const scrollToSection = (href: string) => {
@@ -133,7 +123,7 @@ export default function Navbar({ className }: { className?: string }) {
               Portfolio
             </Link>
             <Link
-              href="/about-us"
+              href="/about"
               className="rounded-full px-3 py-1 text-sm text-gray-300 transition-colors hover:text-white"
             >
               About Us
@@ -162,7 +152,7 @@ export default function Navbar({ className }: { className?: string }) {
           </Link>
           <span className="text-gray-600">|</span>
           <span className="text-xs text-gray-400">DU</span>
-          <Link href={"/contact-us"}>
+          <Link href={"/contact"}>
             <Button
               variant="outline"
               size="sm"

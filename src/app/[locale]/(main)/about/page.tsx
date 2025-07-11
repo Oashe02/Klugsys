@@ -1,4 +1,4 @@
-import FloatingWhatsapp from "@/components/floating-whatsapp";
+
 import Image from "next/image";
 import { FaInstagram, FaFacebookF, FaWhatsapp } from "react-icons/fa";
 
