@@ -4,6 +4,7 @@ import { cn } from "@/lib/utils";
 import { AnimatePresence, motion } from "framer-motion";
 import { useState } from "react";
 import { Meteors } from "./meteor";
+import Image from "next/image";
 
 export const HoverEffect = ({
   items,
@@ -12,6 +13,7 @@ export const HoverEffect = ({
   items: {
     title: string;
     description: string;
+    image?: string;
     link?: string;
   }[];
   className?: string;
@@ -31,23 +33,48 @@ export const HoverEffect = ({
             {hoveredIndex === idx && (
               <motion.span
                 className="absolute inset-0 block h-full w-full rounded-2xl bg-slate-800/[0.8]"
-                layoutId="hoverBackground"
                 initial={{ opacity: 0 }}
-                animate={{
-                  opacity: 1,
-                  transition: { duration: 0.15 },
-                }}
-                exit={{
-                  opacity: 0,
-                  transition: { duration: 0.15, delay: 0.2 },
-                }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: 0.4, ease: "easeInOut" }}
               />
             )}
           </AnimatePresence>
-          <Card>
-            <CardTitle>{item.title}</CardTitle>
-            <CardDescription>{item.description}</CardDescription>
-          </Card>
+
+          {/* Card Content */}
+          <div className="relative z-20 h-full w-full overflow-hidden rounded-2xl border border-gray-700/50 bg-gray-900/40 p-6 backdrop-blur-sm transition-all duration-300 group-hover:border-gray-600/70">
+            {/* Add Meteors Effect */}
+            <Meteors number={15} />
+
+            {/* Image layer (shown on hover) */}
+            {item.image && (
+              <div
+                className="absolute inset-0 z-10 transition-opacity duration-500 ease-in-out"
+                style={{ opacity: hoveredIndex === idx ? 1 : 0 }}
+              >
+                <Image
+                  src={item.image}
+                  alt={item.title}
+                  fill
+                  className="object-cover transition-transform duration-500 ease-in-out group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-black/40"></div>
+              </div>
+            )}
+
+            {/* Text content (hidden on hover) */}
+            <div
+              className="relative z-20 transition-opacity duration-500 ease-in-out"
+              style={{ opacity: hoveredIndex === idx ? 0 : 1 }}
+            >
+              <h4 className="mb-4 text-lg font-medium tracking-wide text-white">
+                {item.title}
+              </h4>
+              <p className="text-sm leading-relaxed tracking-wide text-gray-400 transition-colors duration-300 group-hover:text-gray-300">
+                {item.description}
+              </p>
+            </div>
+          </div>
         </div>
       ))}
     </div>
