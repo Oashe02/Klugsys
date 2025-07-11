@@ -13,6 +13,8 @@ import Image from "next/image";
 import { toast } from "sonner";
 
 import { Button } from "@/components/ui/button";
+import ChangeLangButton from "@/components/change-lang-button";
+import ChangeThemeButton from "@/components/change-theme-button";
 
 const scrollToSection = (href: string) => {
   const section = document.getElementById(href);
@@ -144,14 +146,14 @@ export default function Navbar({ className }: { className?: string }) {
         </div>
 
         <div className="flex items-center space-x-4">
-          <Link
+          <ChangeLangButton />
+          <ChangeThemeButton />
+          {/* <Link
             href="/help-center"
             className="text-xs text-gray-400 transition-colors hover:text-white"
           >
             Help Center
-          </Link>
-          <span className="text-gray-600">|</span>
-          <span className="text-xs text-gray-400">DU</span>
+          </Link> */}
           <Link href={"/contact"}>
             <Button
               variant="outline"
