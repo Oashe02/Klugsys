@@ -127,7 +127,8 @@ export default function IntroductionSection() {
                 transition={{ duration: 0.6, delay: 1.0 }}
                 className="mt-8"
               >
-                <AIROICard />
+                <HoverEffect items={rightBottomCardData} className="grid-cols-1 w-full" />
+                {/* <AIROICard /> */}
               </motion.div>
             </motion.div>
           </div>

@@ -2,16 +2,12 @@
 import { GlowingEffect } from "@/components/services/ui/glowing-effect";
 import Image from "next/image";
 import Link from "next/link";
-import { motion } from "framer-motion";
+import { motion, easeInOut } from "framer-motion";
 import { services } from "@/components/services/service-page";
 
 const columnVariants = {
   hidden: { opacity: 0, y: 40 },
-  visible: (i: number) => ({
-    opacity: 1,
-    y: 0,
-    transition: { delay: 0.15 * i, duration: 0.7, ease: "easeOut" },
-  }),
+  visible: { opacity: 1, y: 0, transition: { duration: 0.7, ease: easeInOut } },
 };
 
 export default function Footer() {
@@ -32,7 +28,6 @@ export default function Footer() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          custom={0}
         >
           <div className="mb-4 flex items-center gap-2">
             <Image
@@ -90,7 +85,6 @@ export default function Footer() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          custom={1}
         >
           <h3 className="mb-4 font-semibold text-white">Useful Links</h3>
           <ul className="space-y-2 text-sm text-gray-300">
@@ -119,7 +113,6 @@ export default function Footer() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          custom={2}
         >
           <h3 className="mb-4 font-semibold text-white">Company</h3>
           <ul className="space-y-2 text-sm text-gray-300">
@@ -148,7 +141,6 @@ export default function Footer() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          custom={3}
         >
           <h3 className="mb-4 font-semibold text-white">Our Services</h3>
           <ul className="space-y-2 text-xs text-gray-300">
@@ -179,7 +171,6 @@ export default function Footer() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          custom={4}
         >
           <h3 className="mb-4 font-semibold text-white">
             Do you have any questions?
