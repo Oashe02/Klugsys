@@ -1736,5 +1736,142 @@
         }
       }
     }
+  },
+
+  
+  "CareersPage": {
+    "hero": {
+      "title": "Join the KLUGSYS tribe.",
+      "highlight": "Build. Own. Grow.",
+      "description": "At KLUGSYS, you're not just another employee. You're a Builder, a Visionary, a Leader.",
+      "imageAlt": "KLUGSYS team photo - Required: 1200x600px"
+    },
+    "titlesSection": {
+      "title": "Titles don't build things... people do.",
+      "imageAlt": "KLUGSYS team office - Required: 1000x400px",
+      "description1": "Here, you'll get the freedom to own your work, the trust to take big swings, and the opportunity to level up fast.",
+      "description2": "If you're someone who gets excited by challenges, thrives on innovation, and wants to make a real dent in the world - welcome. You just found your people!"
+    },
+    "whyKlugsys": {
+      "title": "Why KLUGSYS?",
+      "highlight": "Because You're Meant for More.",
+      "cards": {
+        "totalOwnership": {
+          "title": "Total ownership",
+          "description": "Your ideas matter here. You lead the projects. You make the calls. You drive the impact."
+        },
+        "workMatters": {
+          "title": "Work that actually matters",
+          "description": "No busywork. No fluff. What you build here moves the needle and helps shape the future."
+        },
+        "freedomToBuild": {
+          "title": "Freedom to Build",
+          "description": "No micromanagement. Just you, your ideas, and the green light to ship, scale, and make things happen."
+        },
+        "globalWork": {
+          "title": "Global Work. Real Reach.",
+          "description": "Work with teams, partners, and customers across the globe. Your ideas won't just stay local—they'll make waves worldwide."
+        }
+      }
+    },
+    "gallery": {
+      "boldImageAlt": "Fortune favours the bold image - Required: 400x500px",
+      "officePhoto1": "Office photo - Required: 240x160px",
+      "officePhoto2": "Office photo - Required: 240x160px",
+      "officePhoto3": "Office photo - Required: 240x160px",
+      "officePhoto4": "Office photo - Required: 240x160px",
+      "officePhoto5": "Office photo - Required: 240x160px",
+      "officePhoto6": "Office photo - Required: 240x160px"
+    },
+    "opportunities": {
+      "title": "Team up with KLUGSYS & design what's next in the world of AI",
+      "description": "If building AI-driven experiences gets your heart racing, jump in. We're here to reshape the future - one pixel, one interaction, & one bold idea at a time.",
+      "currentOpenings": {
+        "title": "Current openings",
+        "description1": "KLUGSYS is growing quickly, and we are always on the lookout for talented innovators to join our team. We expect to be hiring for roles such as full-stack engineers, AI researchers/architects, and XR (extended reality) designers in the near future. If you’re passionate about building the future of AI and digital technology, we would like to hear from you.",
+        "description2": "In the meantime, feel free to reach out through our Contact form for any career inquiries, or check back later for detailed job postings and opportunities to join the KLUGSYS team.",
+        "button": "Explore jobs"
+      },
+      "quote": "We're always hunting for game-changers."
+    },
+    "heroCard": {
+      "title": "KLUGSYS is more than a workplace it's a launchpad.",
+      "description": "Ready to build your future? Let's go",
+      "button": "Join Now"
+    },
+    "newsletter": {
+      "title": "Join 13,376+ subscribers",
+      "description": "We share stories around AI agents every 2 weeks. No spam.",
+      "emailPlaceholder": "Enter your email",
+      "button": "Subscribe"
+    }
+  },
+
+  
+  "ContactKlugsys": {
+    "header": {
+      "title": "Contact Us",
+      "breadcrumbHome": "Home",
+      "breadcrumbContact": "Contact Us"
+    },
+    "contactInfo": {
+      "subtitle": "Quick Contact Info",
+      "title": "Contact Information",
+      "cards": {
+        "location": {
+          "title": "Location",
+          "description": "KLUGSYS UG, Aachen, Germany"
+        },
+        "email": {
+          "title": "Email us",
+          "description": "info@KLUGSYS.com"
+        },
+        "phone": {
+          "title": "Free Call",
+          "description": "+49 172 2773241"
+        },
+        "hours": {
+          "title": "Opening hour",
+          "description": "Mon to Fri: 09AM - 05PM\nSaturday & Sunday: Closed"
+        }
+      }
+    },
+    "getInTouch": {
+      "title": "Get In Touch!",
+      "imageAlt": "AI-powered contact",
+      "form": {
+        "fullNamePlaceholder": "Your name",
+        "emailPlaceholder": "Email Address",
+        "phonePlaceholder": "Phone Number",
+        "companyPlaceholder": "Company name",
+        "subjectPlaceholder": "Select Subject",
+        "subjects": [
+          { "label": "General Inquiry", "value": "general-inquiry" },
+          { "label": "Technical Support", "value": "technical-support" },
+          { "label": "Sales", "value": "sales" },
+          { "label": "Partnership", "value": "partnership" },
+          { "label": "Careers", "value": "careers" },
+          { "label": "AI Agents", "value": "ai-agents" },
+          { "label": "Custom Software", "value": "custom-software" },
+          { "label": "Immersive Experiences", "value": "immersive-experiences" }
+        ],
+        "descriptionPlaceholder": "How can we help you? feel free to get in touch!*",
+        "submitButton": "Submit Message"
+      },
+      "responseInfo": "We typically respond within one business day. Feel free to also engage with Hayy.AI, our voice assistant, on this page to ask questions or schedule a call instantly.",
+      "directContact": {
+        "title": "Do you prefer direct conversation?",
+        "email": "Email: info@KLUGSYS.com"
+      }
+    },
+    "cta": {
+      "subtitle": "GET STARTED",
+      "title": "Let’s Build the Future. Together.",
+      "description": "Ready to explore how truly autonomous AI agents, robust custom software, or immersive experiences can redefine your business? Connect directly with our founders for a strategic discovery call. Share your goals and challenges, and we’ll craft a solution that drives real, measurable impact.",
+      "button": "Contact us",
+      "imageAlt": "AI Robot Character"
+    }
   }
+
+
 }

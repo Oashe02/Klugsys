@@ -15,11 +15,25 @@ import Portfolio from "@/components/portfolio";
 import WhoWeAre from "@/components/who-we-are";
 import Blogs from "@/components/blogs";
 import Hero from "@/components/hero";
+import HeroSection from "@/components/homepage/heroSection";
+import IntroductionSection from "@/components/homepage/introduction";
+import CoreCapabilitiesSection from "@/components/homepage/servicesCard";
+import { AIVoiceAssistant } from "@/components/homepage/ai-voice-assistant";
+import CaraouselService from "@/components/homepage/carousel-service";
+import KlugsysDifference from "@/components/homepage/difference-section";
+import Image from "next/image";
 
 export default function Home() {
   return (
     <div className="relative">
-      <Hero />
+      {/* <Hero /> */}
+      <HeroSection />
+      <IntroductionSection />
+      <CoreCapabilitiesSection />
+      <AIVoiceAssistant />
+      <CaraouselService />
+      <KlugsysDifference />
+
       <WhatWeOffer />
       <WhoWeAre />
       <StatsSection />
