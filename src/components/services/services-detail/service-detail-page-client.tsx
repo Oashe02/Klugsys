@@ -16,12 +16,13 @@ import {
 } from "../servicesData/services-data";
 import { ServiceNotFound } from "./serviceNotFound";
 import { ServiceHero } from "./serviceHero";
-import { ServiceStickyScroll } from "./serviceStickyScroll";
 import { ServiceFeatures } from "./serviceFeatures";
 import { ServiceBenefits } from "./serviceBenefits";
 import { ServiceTechnologies } from "./serviceTechnologies";
 import { ServiceRelated } from "./serviceRelated";
 import { ServiceCTA } from "./serviceCta";
+import ServiceSolution from "./service-solution";
+import ServiceCarousel from "./serviceCarousel";
 
 const iconMap = {
   Brain,
@@ -54,19 +55,24 @@ export default function ServiceDetailPageClient({
 
   return (
     <div className="min-h-screen overflow-hidden bg-[#040711] text-white">
-      <ServiceHero service={service} IconComponent={IconComponent} />
+      <ServiceHero
+        title={service.title}
+        shortDescription={service.shortDescription}
+        headline={service.headline}
+      />
 
-      <ServiceStickyScroll service={service} IconComponent={IconComponent} />
-
-      <ServiceFeatures features={service.features} />
+      <ServiceSolution />
 
       <ServiceBenefits benefits={service.keyBenefits} />
+      <ServiceCarousel />
+      <ServiceRelated relatedServices={relatedServices} />
+      {/* <ServiceFeatures features={service.features} />
+
 
       <ServiceTechnologies technologies={service.technologies} />
 
-      <ServiceRelated relatedServices={relatedServices} />
 
-      <ServiceCTA serviceTitle={service.title} />
+      <ServiceCTA serviceTitle={service.title} /> */}
     </div>
   );
 }

@@ -16,18 +16,18 @@ const columnVariants = {
 
 export default function Footer() {
   return (
-    <footer className="mx-auto my-8 flex h-[500px] w-full max-w-7xl items-center overflow-x-hidden">
-      <div className="relative flex h-[400px] flex-col gap-10 overflow-hidden rounded-2xl bg-[#1B1D26] px-6 py-10 md:flex-row md:justify-between">
+    <footer className="mx-auto my-8 flex w-full max-w-7xl flex-col items-center overflow-x-hidden px-2 py-8 sm:px-4 md:px-6">
+      <div className="relative flex h-auto w-full flex-col gap-8 overflow-hidden rounded-2xl bg-[#1B1D26] px-4 py-8 sm:px-6 md:h-[400px] md:flex-row md:justify-between md:gap-10 md:py-10">
         <GlowingEffect
           proximity={100}
-          spread={120} // increased spread for wider glow
+          spread={120}
           blur={4}
           movementDuration={1.5}
           borderWidth={5}
         />
         {/* Logo and description */}
         <motion.div
-          className="min-w-[200px] flex-1"
+          className="flex min-w-[140px] flex-1 flex-col items-center md:items-start"
           variants={columnVariants}
           initial="hidden"
           whileInView="visible"
@@ -38,12 +38,13 @@ export default function Footer() {
             <Image
               src="/assets/home/logo.png"
               alt="KLUGSYS"
-              width={140}
+              width={130}
               height={60}
+              className="h-auto w-24 md:h-[60px] md:w-[140px]"
             />
           </div>
           <motion.p
-            className="mb-6 text-lg text-gray-300"
+            className="mb-6 text-center text-base text-gray-300 md:text-left md:text-lg"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3, duration: 0.7 }}
@@ -52,14 +53,15 @@ export default function Footer() {
             We build secure AI agents and full-stack apps that automate complex
             workflows and drive real ROI.
           </motion.p>
-          <div className="flex gap-4">
+          <div className="flex justify-center gap-4 md:justify-start">
             <Link href="#">
               <span className="sr-only">YouTube</span>
               <Image
                 src="/assets/home/youtube.png"
                 alt="KLUGSYS"
-                width={40}
-                height={40}
+                width={32}
+                height={32}
+                className="h-8 w-8 md:h-10 md:w-10"
               />
             </Link>
             <Link href="#">
@@ -67,8 +69,9 @@ export default function Footer() {
               <Image
                 src="/assets/home/twitter.png"
                 alt="KLUGSYS"
-                width={40}
-                height={40}
+                width={32}
+                height={32}
+                className="h-8 w-8 md:h-10 md:w-10"
               />
             </Link>
             <Link href="#">
@@ -76,8 +79,9 @@ export default function Footer() {
               <Image
                 src="/assets/home/linked-in.png"
                 alt="KLUGSYS"
-                width={40}
-                height={40}
+                width={32}
+                height={32}
+                className="h-8 w-8 md:h-10 md:w-10"
               />
             </Link>
           </div>
@@ -85,7 +89,7 @@ export default function Footer() {
 
         {/* Useful Links */}
         <motion.div
-          className="min-w-[150px] flex-1"
+          className="mt-8 flex min-w-[120px] flex-1 flex-col items-center md:mt-0 md:items-start"
           variants={columnVariants}
           initial="hidden"
           whileInView="visible"
@@ -114,7 +118,7 @@ export default function Footer() {
 
         {/* Company */}
         <motion.div
-          className="min-w-[150px] flex-1"
+          className="mt-8 flex min-w-[120px] flex-1 flex-col items-center md:mt-0 md:items-start"
           variants={columnVariants}
           initial="hidden"
           whileInView="visible"
@@ -143,7 +147,7 @@ export default function Footer() {
 
         {/* Our Services */}
         <motion.div
-          className="min-w-[180px] flex-1"
+          className="mt-8 flex min-w-[150px] flex-1 flex-col items-center md:mt-0 md:items-start"
           variants={columnVariants}
           initial="hidden"
           whileInView="visible"
@@ -174,7 +178,7 @@ export default function Footer() {
 
         {/* Contact/Questions */}
         <motion.div
-          className="min-w-[220px] flex-1"
+          className="mt-8 flex min-w-[200px] flex-1 flex-col items-center md:mt-0 md:items-start"
           variants={columnVariants}
           initial="hidden"
           whileInView="visible"
@@ -187,7 +191,7 @@ export default function Footer() {
           <p className="mb-4 text-sm text-gray-300">
             Feel free to send us your questions or request a free consultation.
           </p>
-          <form className="flex flex-col gap-2">
+          <form className="mx-auto flex w-full max-w-xs flex-col gap-2 md:mx-0">
             <input
               type="email"
               placeholder="Enter Your Email"

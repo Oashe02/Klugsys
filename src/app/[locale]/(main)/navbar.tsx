@@ -58,9 +58,9 @@ export default function Navbar({ className }: { className?: string }) {
       animate={hidden && isInclusion ? "hidden" : "visible"}
       transition={{ duration: 0.3, ease: "easeInOut", delay: 0.2 }}
       className={cn(
-        "from-2% relative top-0 z-50 w-full bg-transparent",
-        isInclusion && "sticky",
-        className,
+        "relative top-0 z-50 w-full bg-transparent",
+        // isInclusion && "sticky",
+        // className,
       )}
     >
       {/* First Navbar */}
@@ -105,21 +105,22 @@ export default function Navbar({ className }: { className?: string }) {
       // </div> */}
 
       {/* Second Navbar */}
-      <nav className="relative z-10 mx-auto flex w-full max-w-7xl items-center justify-between bg-transparent px-6 py-6">
+      <nav className="relative z-10 mx-auto flex w-full max-w-7xl items-center justify-between bg-transparent px-4 py-4 sm:px-6 sm:py-6">
         <div className="flex items-center">
           <Link href={"/"}>
             <Image
               src={"/assets/home/logo.png"}
               alt="KLUGSYS LOGO"
               width={130}
-              height={80}
-              className="object-fit"
+              height={60}
+              className="h-auto w-24 object-contain sm:h-[80px] sm:w-[130px]"
             />
           </Link>
         </div>
 
-        <div className="flex flex-1 justify-center">
-          <div className="flex items-center space-x-2 rounded-full border border-gray-700 bg-[#181C23] px-6 py-2">
+        {/* Desktop menu */}
+        <div className="hidden flex-1 justify-center md:flex">
+          <div className="flex items-center space-x-2 rounded-full border border-gray-700 bg-[#181C23] px-4 py-2 sm:px-6">
             <Link
               href="/services"
               className="rounded-full px-3 py-1 text-sm text-gray-300 transition-colors hover:text-white"
@@ -153,7 +154,8 @@ export default function Navbar({ className }: { className?: string }) {
           </div>
         </div>
 
-        <div className="flex items-center space-x-4">
+        {/* Right group */}
+        <div className="hidden items-center space-x-4 md:flex">
           <Link
             href="/help-center"
             className="text-xs text-gray-400 transition-colors hover:text-white"
@@ -171,6 +173,11 @@ export default function Navbar({ className }: { className?: string }) {
               Contact Us
             </Button>
           </Link>
+        </div>
+
+        {/* Mobile menu button */}
+        <div className="flex items-center md:hidden">
+          <MobileNavbar />
         </div>
       </nav>
     </motion.header>

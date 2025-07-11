@@ -98,11 +98,11 @@ export function BenefitCard({ benefit, index, size }: BenefitCardProps) {
     >
       <motion.div
         whileHover={{ y: -8, scale: 1.02 }}
-        className="relative h-full cursor-pointer overflow-hidden rounded-3xl border border-gray-200 bg-white p-8 shadow-lg transition-shadow duration-300 hover:shadow-xl"
+        className="relative h-full cursor-pointer overflow-hidden rounded-3xl border border-[#353545] bg-[#23232b] p-8 shadow-lg transition-shadow duration-300 hover:shadow-xl"
       >
         {/* Animated background gradient */}
         <motion.div
-          className={`absolute inset-0 bg-gradient-to-br ${gradient} opacity-0 transition-opacity duration-500 group-hover:opacity-100`}
+          className={`absolute inset-0 bg-gradient-to-br from-[#23232b] to-[#23232b] opacity-0 transition-opacity duration-500 group-hover:opacity-60`}
           initial={false}
         />
 
@@ -111,7 +111,7 @@ export function BenefitCard({ benefit, index, size }: BenefitCardProps) {
           {[...Array(4)].map((_, i) => (
             <motion.div
               key={i}
-              className={`absolute h-2 w-2 ${bgColor} rounded-full`}
+              className={`absolute h-2 w-2 rounded-full bg-blue-900/60`}
               style={{
                 left: `${15 + i * 25}%`,
                 top: `${20 + i * 15}%`,
@@ -130,8 +130,8 @@ export function BenefitCard({ benefit, index, size }: BenefitCardProps) {
         </div>
 
         {/* Decorative elements */}
-        <div className="absolute right-4 top-4 h-16 w-16 rounded-full bg-gray-50 opacity-20 transition-opacity duration-300 group-hover:opacity-40" />
-        <div className="absolute bottom-4 left-4 h-8 w-8 rounded-lg bg-gray-100 opacity-20 transition-opacity duration-300 group-hover:opacity-40" />
+        <div className="absolute right-4 top-4 h-16 w-16 rounded-full bg-blue-900/20 opacity-20 transition-opacity duration-300 group-hover:opacity-40" />
+        <div className="absolute bottom-4 left-4 h-8 w-8 rounded-lg bg-blue-900/20 opacity-20 transition-opacity duration-300 group-hover:opacity-40" />
 
         {/* Content */}
         <div className="relative z-10 flex h-full flex-col justify-center">
@@ -141,7 +141,7 @@ export function BenefitCard({ benefit, index, size }: BenefitCardProps) {
             whileHover={{ scale: 1.1, rotate: 5 }}
           >
             <motion.div
-              className={`absolute inset-0 bg-gradient-to-br ${gradient} rounded-2xl`}
+              className={`absolute inset-0 rounded-2xl bg-gradient-to-br from-[#23232b] to-[#353545]`}
               animate={{
                 scale: [1, 1.1, 1],
                 opacity: [0.5, 0.8, 0.5],
@@ -152,29 +152,29 @@ export function BenefitCard({ benefit, index, size }: BenefitCardProps) {
                 ease: "easeInOut",
               }}
             />
-            <div className="relative flex h-full w-full items-center justify-center rounded-2xl border border-gray-200 bg-white shadow-sm">
+            <div className="relative flex h-full w-full items-center justify-center rounded-2xl border border-[#353545] bg-[#23232b] shadow-sm">
               <IconComponent
-                className={`h-1/2 w-1/2 ${iconColor} transition-transform duration-300 group-hover:scale-110`}
+                className={`h-1/2 w-1/2 text-blue-300 transition-transform duration-300 group-hover:scale-110`}
               />
             </div>
           </motion.div>
 
           {/* Benefit text */}
           <h3
-            className={`${textSizes[size]} mb-4 font-bold leading-tight text-gray-900 transition-colors duration-300 group-hover:text-gray-800`}
+            className={`${textSizes[size]} mb-4 font-bold leading-tight text-white transition-colors duration-300 group-hover:text-blue-200`}
           >
             {benefit}
           </h3>
 
           {/* Progress bar */}
           <motion.div
-            className="h-2 overflow-hidden rounded-full bg-gray-200"
+            className="h-2 overflow-hidden rounded-full bg-[#353545]"
             initial={{ width: 0 }}
             whileInView={{ width: "100%" }}
             transition={{ duration: 1, delay: index * 0.2 }}
           >
             <motion.div
-              className={`h-full bg-gradient-to-r ${gradient.replace("from-", "from-").replace("to-", "to-").replace("-50", "-500").replace("-100", "-600")} rounded-full`}
+              className="h-full rounded-full bg-blue-700"
               initial={{ width: "0%" }}
               whileInView={{ width: "100%" }}
               transition={{ duration: 1.5, delay: index * 0.2 }}
@@ -189,8 +189,8 @@ export function BenefitCard({ benefit, index, size }: BenefitCardProps) {
               transition={{ delay: 0.5 }}
               className="mt-6"
             >
-              <div className="flex items-center gap-2 text-sm text-gray-600">
-                <div className="h-2 w-2 animate-pulse rounded-full bg-green-500" />
+              <div className="flex items-center gap-2 text-sm text-blue-200">
+                <div className="h-2 w-2 animate-pulse rounded-full bg-green-400" />
                 <span>Proven Results</span>
               </div>
             </motion.div>
@@ -198,13 +198,13 @@ export function BenefitCard({ benefit, index, size }: BenefitCardProps) {
         </div>
 
         {/* Border effect */}
-        <div className="absolute inset-0 rounded-3xl border-2 border-transparent transition-colors duration-500 group-hover:border-gray-300" />
+        <div className="absolute inset-0 rounded-3xl border-2 border-blue-700/40 transition-colors duration-500 group-hover:border-blue-400/60" />
 
         {/* Subtle glow effect */}
         <motion.div
-          className="absolute inset-0 rounded-3xl bg-gradient-to-br from-gray-100/0 to-gray-200/0 transition-all duration-500 group-hover:from-gray-100/20 group-hover:to-gray-200/20"
+          className="absolute inset-0 rounded-3xl bg-gradient-to-br from-blue-900/10 to-blue-900/0 transition-all duration-500 group-hover:from-blue-900/20 group-hover:to-blue-900/10"
           whileHover={{
-            boxShadow: "0 20px 40px rgba(0, 0, 0, 0.1)",
+            boxShadow: "0 20px 40px rgba(0, 0, 0, 0.2)",
           }}
         />
       </motion.div>

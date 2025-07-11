@@ -13,7 +13,7 @@ export function BenefitGrid({ benefits }: BenefitGridProps) {
       "medium",
       "small",
       "small",
-      "large",
+      "small",
       "small",
       "medium",
       "small",

@@ -1,6 +1,5 @@
 "use client";
 import React from "react";
-import HeroSection from "./hero-section";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { Badge } from "@/components/ui/badge";
@@ -23,6 +22,7 @@ import {
 } from "lucide-react";
 import Service3DCard from "./service3dcard";
 import Link from "next/link";
+import HeroSection from "../homepage/heroSection";
 
 export const services = [
   {
