@@ -183,6 +183,26 @@ export const AIVoiceAssistant = () => {
     return () => el.removeEventListener("scroll", handleScroll);
   }, [activeCard]); // Add activeCard as dependency so thumb updates when card changes
 
+  // Add this new useEffect to ensure button visibility on initial load
+  const [, forceRender] = useState({});
+  const forceUpdate = () => forceRender({});
+
+  useEffect(() => {
+    // Short timeout to ensure DOM elements are rendered and refs are populated
+    const timer = setTimeout(() => {
+      // Force set the active card to ensure button visibility
+      setActiveCard(0);
+      // Force handle scroll to update UI state
+      handleScroll();
+      
+      // Force a re-render after setting the active card
+      // This will ensure the button visibility logic runs
+      forceUpdate();
+    }, 300); // Increased from 100ms to 300ms for better reliability
+    
+    return () => clearTimeout(timer);
+  }, []); // Empty dependency array means this runs once on mount
+
   return (
     <div className="min-h-screen bg-[#040711] px-4 py-16">
       <div className="mx-auto max-w-6xl">
@@ -286,16 +306,19 @@ export const AIVoiceAssistant = () => {
                         {item.description}
                       </p>
 
-                      {/* View More Button - only show for active card */}
-                      {activeCard === index && (
-                        <motion.button
-                          initial={{ opacity: 0, y: 20 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          transition={{ delay: 0.2 }}
-                          className="rounded-full border border-slate-200 bg-white px-6 py-2 text-sm font-medium text-black transition-colors hover:bg-gray-100"
+                      {/* View More Button with guaranteed visibility for first card */}
+                      {(activeCard === index || index === 0) && (
+                        <motion.div
+                          initial={{ opacity: 1 }} 
+                          animate={{ opacity: 1 }}
+                          className="opacity-100"
                         >
-                          View More
-                        </motion.button>
+                          <button
+                            className="rounded-full border border-slate-200 bg-white px-6 py-2 text-sm font-medium text-black transition-colors hover:bg-gray-100"
+                          >
+                            View More
+                          </button>
+                        </motion.div>
                       )}
                     </div>
                   ))}

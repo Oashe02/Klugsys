@@ -1,7 +1,7 @@
 "use client";
 import { cn } from "@/lib/utils";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
-import React, { useEffect, useMemo, useRef, useState } from "react";
+import React, { useMemo, useRef } from "react";
 import * as THREE from "three";
 
 export const CanvasRevealEffect = ({
@@ -23,43 +23,23 @@ export const CanvasRevealEffect = ({
   dotSize?: number;
   showGradient?: boolean;
 }) => {
-  // Add state to ensure component is mounted before rendering Three.js content
-  const [isMounted, setIsMounted] = useState(false);
-
-  // Use useEffect to set mounted state after component mounts
-  useEffect(() => {
-    setIsMounted(true);
-    return () => setIsMounted(false);
-  }, []);
-
   return (
-    <div className={cn("h-full relative bg-transparent w-full", containerClassName)}>
+    <div className={cn("h-full relative bg-white w-full", containerClassName)}>
       <div className="h-full w-full">
-        {isMounted && (
-          <Canvas
-            gl={{ 
-              alpha: true,
-              antialias: true,
-              powerPreference: "high-performance" 
-            }}
-            style={{ position: 'absolute' }}
-          >
-            <DotMatrix
-              colors={colors ?? [[0, 255, 255]]}
-              dotSize={dotSize ?? 3}
-              opacities={
-                opacities ?? [0.3, 0.3, 0.3, 0.5, 0.5, 0.5, 0.8, 0.8, 0.8, 1]
-              }
-              shader={`
-                float animation_speed_factor = ${animationSpeed.toFixed(1)};
-                float intro_offset = distance(u_resolution / 2.0 / u_total_size, st2) * 0.01 + (random(st2) * 0.15);
-                opacity *= step(intro_offset, u_time * animation_speed_factor);
-                opacity *= clamp((1.0 - step(intro_offset + 0.1, u_time * animation_speed_factor)) * 1.25, 1.0, 1.25);
-              `}
-              center={["x", "y"]}
-            />
-          </Canvas>
-        )}
+        <DotMatrix
+          colors={colors ?? [[0, 255, 255]]}
+          dotSize={dotSize ?? 3}
+          opacities={
+            opacities ?? [0.3, 0.3, 0.3, 0.5, 0.5, 0.5, 0.8, 0.8, 0.8, 1]
+          }
+          shader={`
+              float animation_speed_factor = ${animationSpeed.toFixed(1)};
+              float intro_offset = distance(u_resolution / 2.0 / u_total_size, st2) * 0.01 + (random(st2) * 0.15);
+              opacity *= step(intro_offset, u_time * animation_speed_factor);
+              opacity *= clamp((1.0 - step(intro_offset + 0.1, u_time * animation_speed_factor)) * 1.25, 1.0, 1.25);
+            `}
+          center={["x", "y"]}
+        />
       </div>
       {showGradient && (
         <div className="absolute inset-0 bg-gradient-to-t from-gray-950 to-[84%]" />
