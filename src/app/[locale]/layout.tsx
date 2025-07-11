@@ -4,7 +4,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { Toaster } from "@/components/ui/sonner";
 import { getMessages } from "next-intl/server";
 import { ThemeProvider } from "next-themes";
-import { Poppins } from "next/font/google";
+import { Poppins, Red_Hat_Display } from "next/font/google";
 import { routing } from "@/i18n/routing";
 import localFont from "next/font/local";
 import type { Metadata } from "next";
@@ -12,15 +12,15 @@ import { cn } from "@/lib/utils";
 import Script from "next/script"; // added
 import "@/app/globals.css";
 
-const poppins = Poppins({
+const redHatDisplay = Red_Hat_Display({
   subsets: ["latin"],
-  variable: "--font-poppins",
-  weight: ["600", "700", "900"],
+  variable: "--font-redHatDisplay",
+  weight: ["400", "600", "700", "900"], // add 400 for normal weight
 });
-const codecPro = localFont({
-  src: "../fonts/codec-pro.regular.ttf",
-  variable: "--font-codecPro-sans",
-});
+// const codecPro = localFont({
+//   src: "../fonts/codec-pro.regular.ttf",
+//   variable: "--font-codecPro-sans",
+// });
 const bahjiSansArabic = localFont({
   src: "../fonts/bahij-the-sans-arabic-plain.ttf",
   variable: "--font-bahjiSansArabic-sans",
@@ -28,51 +28,51 @@ const bahjiSansArabic = localFont({
 
 export const metadata: Metadata = {
   title: {
-    template: "%s - Univest Paints Saudi Arabia",
-    default: "Univest Paints | Premium Coatings & Adhesives Since 1976",
+    template: "%s - Klugsys",
+    default: "Klugsys | Premium Coatings & Adhesives Since 1976",
   },
   description:
-    "Univest is a leading Saudi Arabian manufacturer of high-quality paints, coatings, wood finishes, and adhesives. Explore our trusted solutions for homes and industries, serving Saudi Arabia since 1976.",
+    "Klugsys is a leading manufacturer of high-quality paints, coatings, wood finishes, and adhesives. Explore our trusted solutions for homes and industries, serving since 1976.",
   keywords: [
-    "paints Saudi Arabia",
+    "paints",
     "industrial coatings",
     "decorative paints",
     "epoxy flooring",
     "wood finishes",
     "adhesives manufacturer",
-    "Univest Paints",
-    "paint brands KSA",
-    "paint manufacturer Riyadh",
-    "premium coatings Saudi Arabia",
+    "Klugsys",
+    "paint brands",
+    "paint manufacturer",
+    "premium coatings",
   ],
   openGraph: {
-    title: "Univest Paints | Premium Coatings & Adhesives Since 1976",
+    title: "Klugsys | Premium Coatings & Adhesives Since 1976",
     description:
-      "Explore Univest’s full range of premium paints, decorative finishes, industrial coatings, and adhesives. Proudly made in Saudi Arabia since 1976.",
-    url: "https://univest.com.sa/en",
-    siteName: "Univest Paints",
-    locale: "en_SA",
+      "Explore Klugsys’s full range of premium paints, decorative finishes, industrial coatings, and adhesives. Proudly made since 1976.",
+    url: "https://klugsys.com/en",
+    siteName: "Klugsys",
+    locale: "en",
     type: "website",
     images: [
       {
-        url: "https://univest.com.sa/assets/company/brand.jpeg",
+        url: "https://klugsys.com/assets/company/brand.jpeg",
         width: 1200,
         height: 630,
-        alt: "Univest Paints - Brand Image",
+        alt: "Klugsys - Brand Image",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Univest Paints | Premium Coatings & Adhesives Since 1976",
+    title: "Klugsys | Premium Coatings & Adhesives Since 1976",
     description:
-      "Discover our wide range of paints, coatings, and adhesives made in Saudi Arabia. Trusted since 1976.",
-    images: ["https://univest.com.sa/assets/company/brand.jpeg"],
-    site: "@univestsa",
+      "Discover our wide range of paints, coatings, and adhesives. Trusted since 1976.",
+    images: ["https://klugsys.com/assets/company/brand.jpeg"],
+    site: "@klugsys",
   },
-  metadataBase: new URL("https://univest.com.sa"),
+  metadataBase: new URL("https://klugsys.com"),
   alternates: {
-    canonical: "https://univest.com.sa/en",
+    canonical: "https://klugsys.com/en",
   },
 };
 
@@ -97,26 +97,26 @@ export default async function RootLayout({
       suppressHydrationWarning
     >
       <head>
-        <link rel="alternate" href="https://univest.com.sa/en" hrefLang="en" />
-        <link rel="alternate" href="https://univest.com.sa/ar" hrefLang="ar" />
+        <link rel="alternate" href="https://klugsys.com/en" hrefLang="en" />
+        <link rel="alternate" href="https://klugsys.com/ar" hrefLang="ar" />
         <link
           rel="alternate"
-          href="https://univest.com.sa/en"
+          href="https://klugsys.com/en"
           hrefLang="x-default"
         />
 
         {/* Organization Schema */}
         <Script
-          id="univest-org-ldjson"
+          id="klugsys-org-ldjson"
           type="application/ld+json"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              name: "Univest Paints",
-              url: "https://univest.com.sa/en",
-              logo: "https://univest.com.sa/assets/company/brand.jpeg",
+              name: "Klugsys",
+              url: "https://klugsys.com/en",
+              logo: "https://klugsys.com/assets/company/brand.jpeg",
               contactPoint: {
                 "@type": "ContactPoint",
                 telephone: "+966-920006192",
@@ -125,9 +125,9 @@ export default async function RootLayout({
                 availableLanguage: ["English", "Arabic"],
               },
               sameAs: [
-                "https://www.instagram.com/univestsa",
-                "https://x.com/univestsa",
-                "https://www.linkedin.com/company/univestksa/",
+                "https://www.instagram.com/klugsys",
+                "https://x.com/klugsys",
+                "https://www.linkedin.com/company/klugsys/",
               ],
               address: {
                 "@type": "PostalAddress",
@@ -142,19 +142,19 @@ export default async function RootLayout({
 
         {/* WebSite Schema */}
         <Script
-          id="univest-website-ldjson"
+          id="klugsys-website-ldjson"
           type="application/ld+json"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
-              name: "Univest Paints",
-              url: "https://univest.com.sa/en",
+              name: "Klugsys",
+              url: "https://klugsys.com/en",
               potentialAction: {
                 "@type": "SearchAction",
                 target:
-                  "https://univest.com.sa/en/search?query={search_term_string}",
+                  "https://klugsys.com/en/search?query={search_term_string}",
                 "query-input": "required name=search_term_string",
               },
             }),
@@ -163,17 +163,17 @@ export default async function RootLayout({
 
         {/* LocalBusiness Schema */}
         <Script
-          id="univest-localbiz-ldjson"
+          id="klugsys-localbiz-ldjson"
           type="application/ld+json"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "LocalBusiness",
-              name: "Univest Paints",
-              image: "https://univest.com.sa/assets/company/brand.jpeg",
-              "@id": "https://univest.com.sa/en",
-              url: "https://univest.com.sa/en",
+              name: "Klugsys",
+              image: "https://klugsys.com/assets/company/brand.jpeg",
+              "@id": "https://klugsys.com/en",
+              url: "https://klugsys.com/en",
               telephone: "+966-920006192",
               address: {
                 "@type": "PostalAddress",
@@ -201,9 +201,9 @@ export default async function RootLayout({
                 closes: "17:00",
               },
               sameAs: [
-                "https://www.instagram.com/univestsa",
-                "https://x.com/univestsa",
-                "https://www.linkedin.com/company/univestksa/",
+                "https://www.instagram.com/klugsys",
+                "https://x.com/klugsys",
+                "https://www.linkedin.com/company/klugsys/",
               ],
             }),
           }}
@@ -213,10 +213,9 @@ export default async function RootLayout({
       <body
         className={cn(
           "antialiased",
-          poppins.variable,
-          codecPro.variable,
+          redHatDisplay.variable,
           bahjiSansArabic.variable,
-          locale == "en" ? "font-codecPro" : "font-bahjiSansArabic",
+          locale == "en" ? "font-redHatDisplay" : "font-bahjiSansArabic",
         )}
       >
         <NextIntlClientProvider messages={messages}>
