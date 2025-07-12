@@ -1,6 +1,6 @@
 'use client';
 import Image from "next/image";
-
+import { GlowingEffect } from "@/components/services/ui/glowing-effect";
 import React from "react";
 import { Boxes } from "@/components/ui/background-boxes";
 import { cn } from "@/lib/utils";
@@ -390,7 +390,7 @@ include:
   <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
     
     
-    <div className="bg-blackkdrop-blur-xl shadow-lg   rounded-xl p-6 sm:p-8">
+    <div className="bg-blackkdrop-blur-xl shadow-lg   rounded-xl p-6 sm:p-4">
       <h2 className="text-3xl sm:text-4xl font-bold mb-4">Let’s <span className=" text-purple-500">Build</span> the Future <span className=" text-purple-500">Together</span>.</h2>
       <p className="text-gray-300 mb-6 text-base sm:text-md">
        Ready to explore how truly autonomous AI agents, robust custom software, or
@@ -412,55 +412,71 @@ solution that drives real, measurable impact.
           <li>Insights from similar AI/software projects</li>
           <li>Overview of our KLUGSYS Playbook for success</li>
           <li>Direct access to visionary leadership</li>
+          <li className="list-none text-blue-500 underline cursor-pointer"><Link href="/about/what-to-expect-from-founder">        
+            Detail
+            </Link></li>
         </ul>
       </div>
     </div>
 
-    
-    <div className="bg-white/5 backdrop-blur-xl shadow-lg border border-white/10 rounded-xl p-6 sm:p-8">
-      <h3 className="text-lg sm:text-xl font-semibold mb-6">Start the Conversation</h3>
-      <form className="space-y-4">
-        <input
-          type="text"
-          placeholder="Full Name"
-          className="w-full bg-transparent border border-gray-600 rounded-md px-4 py-2 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-purple-500"
-        />
-        <input
-          type="email"
-          placeholder="Business Email"
-          className="w-full bg-transparent border border-gray-600 rounded-md px-4 py-2 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-purple-500"
-        />
-        <input
-          type="text"
-          placeholder="Company Name"
-          className="w-full bg-transparent border border-gray-600 rounded-md px-4 py-2 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-purple-500"
-        />
-        
-        <select className="w-full bg-transparent border border-gray-600 rounded-md px-4 py-2 text-sm text-white focus:outline-none focus:border-purple-500">
-          <option className="bg-[#1a1a2e] text-white">Select Industry</option>
-          <option className="bg-[#1a1a2e] text-white">Finance</option>
-          <option className="bg-[#1a1a2e] text-white">Healthcare</option>
-          <option className="bg-[#1a1a2e] text-white">Manufacturing</option>
-          <option className="bg-[#1a1a2e] text-white">Technology</option>
-        </select>
 
-        <textarea
-          rows={4}
-          placeholder="Project Description / Message"
-          className="w-full bg-transparent border border-gray-600 rounded-md px-4 py-2 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-purple-500"
-        />
+      <div className="relative rounded-2xl">
+      {/* Glowing Effect */}
+      <GlowingEffect
+        proximity={100}
+        spread={30}
+        blur={1}
+        movementDuration={1.5}
+        borderWidth={3}
+      />
 
-        <button
-          type="submit"
-          className="mt-2 bg-purple-600 hover:bg-purple-700 text-white rounded-full px-6 py-2 text-sm font-medium transition"
-        >
-          Send Message
-        </button>
-      </form>
+      {/* Card Content */}
+      <div className="rounded-2xl border border-[#3a3a4d] bg-gradient-to-br from-[#181c2a]/80 to-[#23243a]/80 p-8 shadow-xl backdrop-blur-md">
+        <h3 className="text-lg sm:text-xl font-semibold mb-6 text-white">Start the Conversation</h3>
+        <form className="space-y-4">
+          <input
+            type="text"
+            placeholder="Full Name"
+            className="w-full bg-transparent border border-[#444] rounded-md px-4 py-2 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-purple-500"
+          />
+          <input
+            type="email"
+            placeholder="Business Email"
+            className="w-full bg-transparent border border-[#444] rounded-md px-4 py-2 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-purple-500"
+          />
+          <input
+            type="text"
+            placeholder="Company Name"
+            className="w-full bg-transparent border border-[#444] rounded-md px-4 py-2 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-purple-500"
+          />
 
-      <p className="text-xs text-gray-300 mt-4">
-        We typically respond within one business day. You can also engage with <span className="text-purple-400 underline cursor-pointer">Hayy.AI</span>, our voice assistant, to ask questions or schedule a call instantly.
-      </p>
+          <select className="w-full bg-transparent border border-[#444] rounded-md px-4 py-2 text-sm text-white focus:outline-none focus:border-purple-500">
+            <option className="bg-[#1a1a2e] text-white">Select Industry</option>
+            <option className="bg-[#1a1a2e] text-white">Finance</option>
+            <option className="bg-[#1a1a2e] text-white">Healthcare</option>
+            <option className="bg-[#1a1a2e] text-white">Manufacturing</option>
+            <option className="bg-[#1a1a2e] text-white">Technology</option>
+          </select>
+
+          <textarea
+            rows={4}
+            placeholder="Project Description / Message"
+            className="w-full bg-transparent border border-[#444] rounded-md px-4 py-2 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-purple-500"
+          />
+
+          <button
+            type="submit"
+            className="mt-2 bg-purple-600 hover:bg-purple-700 text-white rounded-full px-6 py-2 text-sm font-medium transition"
+          >
+            Send Message
+          </button>
+        </form>
+
+        <p className="text-xs text-gray-300 mt-4">
+          We typically respond within one business day. You can also engage with{" "}
+          <span className="text-purple-400 underline cursor-pointer">Hayy.AI</span>, our voice assistant, to ask questions or schedule a call instantly.
+        </p>
+      </div>
     </div>
   </div>
 </section>
