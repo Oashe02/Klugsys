@@ -58,7 +58,7 @@ export const HeroParallax = ({
   return (
     <div
       ref={ref}
-      className="relative flex h-[300vh] flex-col self-auto overflow-hidden bg-white py-40 antialiased [perspective:1000px] [transform-style:preserve-3d]"
+      className="relative flex h-[300vh] flex-col self-auto overflow-hidden bg-[#131313] py-40 antialiased [perspective:1000px] [transform-style:preserve-3d]"
     >
       <Header />
       <motion.div
@@ -106,7 +106,7 @@ export const Header = () => {
   return (
     <div className="relative left-0 top-0 mx-auto w-full max-w-7xl px-4 py-20 md:py-40">
       <motion.h1
-        className="mb-8 text-2xl font-bold text-gray-900 md:text-7xl"
+        className="mb-8 text-2xl font-bold text-gray-400 md:text-7xl"
         initial={{ opacity: 0, y: 50 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
@@ -166,7 +166,7 @@ export const ProductCard = ({
         scale: 1.05,
       }}
       key={product.title}
-      className="group/product relative h-96 w-[30rem] shrink-0 cursor-pointer"
+      className="group/product relative h-60 w-[26rem] shrink-0 cursor-pointer"
       onClick={handleClick}
     >
       <div className="block group-hover/product:shadow-2xl">
@@ -174,7 +174,7 @@ export const ProductCard = ({
           src={product.thumbnail || "/placeholder.svg"}
           height="600"
           width="600"
-          className="absolute inset-0 h-full w-full rounded-2xl border border-gray-200 object-cover object-left-top shadow-lg"
+          className="absolute inset-0 h-full w-full rounded-2xl border border-gray-700 object-cover object-left-top shadow-lg"
           alt={product.title}
           whileHover={{ scale: 1.02 }}
           transition={{ duration: 0.3 }}
@@ -223,10 +223,10 @@ export const ProductCard = ({
       </div>
 
       {/* Gradient border on hover */}
-      <div className="absolute inset-0 rounded-2xl border-2 border-transparent opacity-0 transition-all duration-300 group-hover/product:border-blue-500 group-hover/product:opacity-100"></div>
+      <div className="absolute inset-0 rounded-2xl border-2 border-transparent opacity-0 transition-all duration-300 group-hover/product:border-blue-400 group-hover/product:opacity-100"></div>
 
       {/* Click indicator */}
-      <div className="pointer-events-none absolute inset-0 rounded-2xl bg-blue-500/10 opacity-0 transition-opacity duration-300 group-hover/product:opacity-100"></div>
+      <div className="pointer-events-none absolute inset-0 rounded-2xl bg-blue-400/10 opacity-0 transition-opacity duration-300 group-hover/product:opacity-100"></div>
     </motion.div>
   );
 };
