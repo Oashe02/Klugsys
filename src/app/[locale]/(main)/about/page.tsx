@@ -1,5 +1,8 @@
-
+"use client"
+import { GlowingEffect } from "@/components/services/ui/glowing-effect";
+import { Button } from "@/components/ui/button";
 import Image from "next/image";
+import Link from "next/link";
 import { FaInstagram, FaFacebookF, FaWhatsapp } from "react-icons/fa";
 
 export default function About() {
@@ -339,58 +342,100 @@ export default function About() {
       </div>
     </section>
     {/* CTA + Contact Section */}
-    <section className=" text-white py-20 px-4 sm:px-8">
-      <div className="max-w-7xl mx-auto flex flex-col lg:flex-row gap-12 items-start">
-        {/* Left: Headline, text, features */}
-        <div className="flex-1 min-w-0">
-          <h2 className="text-3xl sm:text-5xl font-bold leading-tight mb-6">
-            Ready to <span className="text-purple-300">Accelerate</span><br />
-            Your Digital<br />
-            <span className="text-purple-300">Transformation?</span>
-          </h2>
-          <p className="text-gray-300 text-base sm:text-lg mb-10 max-w-lg">
-            Connect directly with our founders to explore the future of intelligent operations and comprehensive digital solutions for your business.
-          </p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-4 text-sm text-gray-200 max-w-2xl">
-            <div>Custom AI Architectures</div>
-            <div>Conversational Intelligence</div>
-            <div>Vision-Driven AI Systems</div>
-            <div>Conversational Intelligence</div>
-            <div>Virtual & Augmented Experiences</div>
-            <div>Predictive Decision Engines</div>
-            <div>Secure Full-Stack Infrastructure</div>
-            <div>Ethical, Efficient AI Deployment</div>
-          </div>
-        </div>
-        {/* Right: Contact Form */}
-        <div className="flex-1 min-w-0 w-full max-w-xl mx-auto lg:mx-0">
-          <form className="bg-[#232323] rounded-2xl p-8 shadow-lg flex flex-col gap-6">
-            <h3 className="text-lg font-semibold mb-2">Contact Us</h3>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <div className="flex-1 flex flex-col gap-1">
-                <label htmlFor="firstName" className="text-sm text-gray-300">First Name</label>
-                <input id="firstName" name="firstName" type="text" placeholder="Steve" className="bg-transparent border border-gray-500 rounded-md px-4 py-2 text-white focus:outline-none focus:border-purple-400" />
-              </div>
-              <div className="flex-1 flex flex-col gap-1">
-                <label htmlFor="lastName" className="text-sm text-gray-300">Last Name</label>
-                <input id="lastName" name="lastName" type="text" placeholder="Rogers" className="bg-transparent border border-gray-500 rounded-md px-4 py-2 text-white focus:outline-none focus:border-purple-400" />
-              </div>
-            </div>
-            <div className="flex flex-col gap-1">
-              <label htmlFor="email" className="text-sm text-gray-300">Email</label>
-              <input id="email" name="email" type="email" placeholder="steve@example.com" className="bg-transparent border border-gray-500 rounded-md px-4 py-2 text-white focus:outline-none focus:border-purple-400" />
-            </div>
-            <div className="flex flex-col gap-1">
-              <label htmlFor="address" className="text-sm text-gray-300">Address</label>
-              <input id="address" name="address" type="text" placeholder="123 Chicago..." className="bg-transparent border border-gray-500 rounded-md px-4 py-2 text-white focus:outline-none focus:border-purple-400" />
-            </div>
-            <button type="submit" className="mt-4 bg-white text-black font-medium rounded-full px-6 py-3 self-start hover:bg-purple-100 transition-all">
-              Schedule Your Strategic Consultation
-            </button>
-          </form>
-        </div>
-      </div>
-    </section>
+   <section className="w-full  text-white py-20 px-4 sm:px-6 md:px-12">
+     <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+       
+       
+       <div className="bg-blackkdrop-blur-xl shadow-lg   rounded-xl p-6 sm:p-4">
+         <h2 className="text-3xl sm:text-4xl font-bold mb-4">Let’s <span className=" text-purple-500">Build</span> the Future <span className=" text-purple-500">Together</span>.</h2>
+         <p className="text-gray-300 mb-6 text-base sm:text-md">
+          Ready to explore how truly autonomous AI agents, robust custom software, or
+   immersive experiences can redefine your business? We invite you to connect directly with our
+   founders for a strategic discovery call. Tell us about your goals and challenges, and we’ll craft a
+   solution that drives real, measurable impact.
+         </p>
+   
+         <div className="mb-6 space-y-2 text-sm sm:text-base">
+           <p><strong>Email:</strong> <a className="text-purple-400 hover:underline" href="mailto:info@KLUGSYS.com">info@KLUGSYS.com</a></p>
+           <p><strong>Phone:</strong> <a className="text-purple-400 hover:underline" href="tel:+491722773241">+49 172 2773241</a></p>
+           <p><strong>Address:</strong> KLUGSYS UG, Aachen, Germany</p>
+         </div>
+   
+         <div className="bg-white/5 backdrop-blur-md rounded-xl p-6 border border-white/10">
+           <h3 className="font-semibold text-lg mb-2">What to Expect from a <span className=" text-purple-500">Founder’s</span> Call</h3>
+           <ul className="text-sm text-gray-300 list-disc pl-4 space-y-1">
+             <li>No-obligation discussion tailored to your goals</li>
+             <li>Insights from similar AI/software projects</li>
+             <li>Overview of our KLUGSYS Playbook for success</li>
+             <li>Direct access to visionary leadership</li>
+             <li className="list-none text-blue-500 underline cursor-pointer"><Link href="/about/what-to-expect-from-founder">        
+            Detail
+            </Link></li>
+           </ul>
+         </div>
+       </div>
+   
+   
+         <div className="relative rounded-2xl">
+         {/* Glowing Effect */}
+         <GlowingEffect
+           proximity={100}
+           spread={30}
+           blur={1}
+           movementDuration={1.5}
+           borderWidth={3}
+         />
+   
+         {/* Card Content */}
+         <div className="rounded-2xl border border-[#3a3a4d] bg-gradient-to-br from-[#181c2a]/80 to-[#23243a]/80 p-8 shadow-xl backdrop-blur-md">
+           <h3 className="text-lg sm:text-xl font-semibold mb-6 text-white">Start the Conversation</h3>
+           <form className="space-y-4">
+             <input
+               type="text"
+               placeholder="Full Name"
+               className="w-full bg-transparent border border-[#444] rounded-md px-4 py-2 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-purple-500"
+             />
+             <input
+               type="email"
+               placeholder="Business Email"
+               className="w-full bg-transparent border border-[#444] rounded-md px-4 py-2 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-purple-500"
+             />
+             <input
+               type="text"
+               placeholder="Company Name"
+               className="w-full bg-transparent border border-[#444] rounded-md px-4 py-2 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-purple-500"
+             />
+   
+             <select className="w-full bg-transparent border border-[#444] rounded-md px-4 py-2 text-sm text-white focus:outline-none focus:border-purple-500">
+               <option className="bg-[#1a1a2e] text-white">Select Industry</option>
+               <option className="bg-[#1a1a2e] text-white">Finance</option>
+               <option className="bg-[#1a1a2e] text-white">Healthcare</option>
+               <option className="bg-[#1a1a2e] text-white">Manufacturing</option>
+               <option className="bg-[#1a1a2e] text-white">Technology</option>
+             </select>
+   
+             <textarea
+               rows={4}
+               placeholder="Project Description / Message"
+               className="w-full bg-transparent border border-[#444] rounded-md px-4 py-2 text-sm text-white placeholder-gray-400 focus:outline-none focus:border-purple-500"
+             />
+   
+             <button
+               type="submit"
+               className="mt-2 bg-purple-600 hover:bg-purple-700 text-white rounded-full px-6 py-2 text-sm font-medium transition"
+             >
+               Send Message
+             </button>
+           </form>
+   
+           <p className="text-xs text-gray-300 mt-4">
+             We typically respond within one business day. You can also engage with{" "}
+             <span className="text-purple-400 underline cursor-pointer">Hayy.AI</span>, our voice assistant, to ask questions or schedule a call instantly.
+           </p>
+         </div>
+       </div>
+     </div>
+   </section>
 </section>
     </>
   );
