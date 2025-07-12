@@ -15,6 +15,7 @@ import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import ChangeLangButton from "@/components/change-lang-button";
 import ChangeThemeButton from "@/components/change-theme-button";
+import { MobileNavbar } from "@/components/mobile-navbar";
 
 const scrollToSection = (href: string) => {
   const section = document.getElementById(href);
@@ -26,7 +27,14 @@ const inclusions_routes = ["product-catalogue"];
 export default function Navbar({ className }: { className?: string }) {
   const t = useTranslations();
   const data: LangType["Navbar"] = t.raw("Navbar");
-  const navItems = data.navItems;
+  // Centralize nav links as an array of objects for both navbars
+  const navLinks = [
+    { href: "/services", title: "Services" },
+    { href: "/portfolio", title: "Portfolio" },
+    { href: "/about", title: "About Us" },
+    { href: "/insights", title: "Insights" },
+    { href: "/careers", title: "Careers" },
+  ];
 
   const [hidden, setHidden] = useState(false);
   const { scrollY } = useScroll();
@@ -113,53 +121,25 @@ export default function Navbar({ className }: { className?: string }) {
         {/* Desktop menu */}
         <div className="hidden flex-1 justify-center md:flex">
           <div className="flex items-center space-x-2 rounded-full border border-gray-700 bg-[#181C23] px-4 py-2 sm:px-6">
-            <Link
-              href="/services"
-              className="rounded-full px-3 py-1 text-sm text-gray-300 transition-colors hover:text-white"
-            >
-              Services
-            </Link>
-            <Link
-              href="/portfolio"
-              className="rounded-full px-3 py-1 text-sm text-gray-300 transition-colors hover:text-white"
-            >
-              Portfolio
-            </Link>
-            <Link
-              href="/about"
-              className="rounded-full px-3 py-1 text-sm text-gray-300 transition-colors hover:text-white"
-            >
-              About Us
-            </Link>
-            <Link
-              href="/insights"
-              className="rounded-full px-3 py-1 text-sm text-gray-300 transition-colors hover:text-white"
-            >
-              Insights
-            </Link>
-            <Link
-              href="/careers"
-              className="rounded-full px-3 py-1 text-sm text-gray-300 transition-colors hover:text-white"
-            >
-              Careers
-            </Link>
+            {navLinks.map(link => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="rounded-full px-3 py-1 text-sm text-gray-300 transition-colors hover:text-white"
+              >
+                {link.title}
+              </Link>
+            ))}
           </div>
         </div>
 
         <div className="flex items-center space-x-4">
           <ChangeLangButton />
-          <ChangeThemeButton />
-          {/* <Link
-            href="/help-center"
-            className="text-xs text-gray-400 transition-colors hover:text-white"
-          >
-            Help Center
-          </Link> */}
-          <Link href={"/contact"}>
+          <Link href="/contact">
             <Button
               variant="outline"
-              size="sm"
-              className="ml-2 rounded-full border border-gray-600 bg-transparent px-5 py-1 text-sm font-normal text-gray-300 hover:bg-gray-800 hover:text-white"
+              size="lg"
+              className="ml-2 rounded-full border border-gray-600 bg-transparent px-6 py-2 text-base font-semibold text-gray-300 hover:bg-gray-800 hover:text-white"
             >
               Contact Us
             </Button>
@@ -168,7 +148,7 @@ export default function Navbar({ className }: { className?: string }) {
 
         {/* Mobile menu button */}
         <div className="flex items-center md:hidden">
-          <MobileNavbar />
+          <MobileNavbar navItems={navLinks} />
         </div>
       </nav>
     </motion.header>

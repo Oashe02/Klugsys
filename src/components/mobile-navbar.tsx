@@ -25,9 +25,8 @@ interface MobileNavbarProps extends ButtonProps {
   className?: string;
 }
 
-export function MobileNavbar({ className, ...props }: MobileNavbarProps) {
+export function MobileNavbar({ className, navItems, ...props }: MobileNavbarProps & { navItems: Array<{ href: string; title: string; redirect?: boolean }> }) {
   const t = useTranslations("Navbar");
-  const navItems: LangType["Navbar"]["navItems"] = t.raw("navItems");
   const [open, setOpen] = useState(false);
 
   return (
@@ -55,11 +54,7 @@ export function MobileNavbar({ className, ...props }: MobileNavbarProps) {
           <DrawerDescription className="sr-only">
             {t("menuTitle")}
           </DrawerDescription>
-          <div className="flex gap-x-2">
-            <ChangeThemeButton className="w-min" />
-            <ChangeLangButton />
-            <GetAQuoteButton />
-          </div>
+        
         </DrawerHeader>
 
         <nav className="px-4">

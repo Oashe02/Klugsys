@@ -1,5 +1,5 @@
 // src/app/[locale]/layout.tsx
-import ScrollToTopButton from "@/components/ScrollToTopButton";
+// import ScrollToTopButton from "@/components/ScrollToTopButton";
 import { NextIntlClientProvider } from "next-intl";
 import { Toaster } from "@/components/ui/sonner";
 import { getMessages } from "next-intl/server";
@@ -229,7 +229,7 @@ export default async function RootLayout({
             <Toaster richColors />
           </ThemeProvider>
         </NextIntlClientProvider>
-        <ScrollToTopButton />
+        {/* <ScrollToTopButton /> */}
       </body>
     </html>
   );
