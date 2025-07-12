@@ -143,6 +143,8 @@ export async function POST(request: Request): Promise<Response> {
       source: "contact_form",
       consentDetails: consentResult.consentDetails,
       complianceFramework: complianceContext.framework,
+      marketingConsent: sanitizedData.marketingConsent,
+      timestamp: sanitizedData.timestamp,
     });
 
     // 9. Send internal notification email
@@ -150,7 +152,8 @@ export async function POST(request: Request): Promise<Response> {
       submissionId,
       country,
       complianceContext,
-      timestamp: new Date().toISOString(),
+      timestamp: sanitizedData.timestamp,
+      marketingConsent: sanitizedData.marketingConsent,
     });
 
     // 10. Update submission status and log email result
@@ -181,6 +184,8 @@ export async function POST(request: Request): Promise<Response> {
       submissionId,
       complianceContext,
       language: body.language || "en",
+      timestamp: sanitizedData.timestamp,
+      marketingConsent: sanitizedData.marketingConsent,
     });
 
     // 12. Update submission with confirmation email status
@@ -291,17 +296,22 @@ function validateContactData(data: any): {
 
   // Required fields validation
   if (
-    !data.name ||
-    typeof data.name !== "string" ||
-    data.name.trim().length < 2
+    !data.firstName ||
+    typeof data.firstName !== "string" ||
+    data.firstName.trim().length < 2
   ) {
-    errors.push("Name is required and must be at least 2 characters");
+    errors.push("First name is required and must be at least 2 characters");
   }
-
+  if (
+    !data.lastName ||
+    typeof data.lastName !== "string" ||
+    data.lastName.trim().length < 2
+  ) {
+    errors.push("Last name is required and must be at least 2 characters");
+  }
   if (!data.email || !isValidEmail(data.email)) {
     errors.push("Valid email address is required");
   }
-
   if (
     !data.message ||
     typeof data.message !== "string" ||
@@ -309,26 +319,29 @@ function validateContactData(data: any): {
   ) {
     errors.push("Message is required and must be at least 10 characters");
   }
-
-  // Consent validation
-  if (!data.consent || data.consent !== true) {
+  // Consent validation (use dataConsent)
+  if (!data.dataConsent || data.dataConsent !== true) {
     errors.push("Consent to data processing is required");
   }
-
   if (errors.length > 0) {
     return { valid: false, error: errors.join(". ") };
   }
-
   // Sanitize and return clean data
   return {
     valid: true,
     data: {
-      name: sanitizeInput(data.name, 100),
+      name: `${sanitizeInput(data.firstName, 50)} ${sanitizeInput(data.lastName, 50)}`.trim(),
+      firstName: sanitizeInput(data.firstName, 50),
+      lastName: sanitizeInput(data.lastName, 50),
       email: sanitizeInput(data.email, 100),
+      phoneNumber: sanitizeInput(data.phoneNumber || "", 30),
       company: sanitizeInput(data.company || "", 100),
       industry: sanitizeInput(data.industry || "", 50),
       message: sanitizeInput(data.message, 5000),
-      consent: true,
+      consent: true, // for legacy code
+      dataConsent: true,
+      marketingConsent: !!data.marketingConsent,
+      timestamp: data.timestamp || new Date().toISOString(),
       language: data.language || "en",
       source: "contact_form",
     },
@@ -440,8 +453,8 @@ async function sendInternalNotification(data: any, metadata: any) {
     const emailContent = generateInternalEmailTemplate(data, metadata);
 
     const { data: emailData, error } = await resend.emails.send({
-      from: "contact@klugsys.com",
-      to: ["info@klugsys.com"],
+      from: "noreply@controlshift.ae",
+      to: ["ashadnasim123@gmail.com"],
       subject: `New Contact Inquiry - ${data.name} (${metadata.submissionId})`,
       html: emailContent,
       headers: {
@@ -470,7 +483,7 @@ async function sendUserConfirmation(data: any, metadata: any) {
     const emailContent = generateConfirmationEmailTemplate(data, metadata);
 
     const { data: emailData, error } = await resend.emails.send({
-      from: "contact@klugsys.com",
+      from: "noreply@controlshift.ae",
       to: [data.email],
       subject: getConfirmationSubject(metadata.language),
       html: emailContent,
@@ -509,14 +522,15 @@ function generateInternalEmailTemplate(data: any, metadata: any) {
             <p style="color: #64748b; margin: 0;">Country: ${metadata.country}</p>
             <p style="color: #64748b; margin: 0;">Compliance: ${metadata.complianceContext.framework}</p>
         </div>
-        
         <div style="background: white; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0;">
             <h3 style="color: #1e293b; margin-top: 0;">Contact Details</h3>
             <p><strong>Name:</strong> ${data.name}</p>
+            <p><strong>First Name:</strong> ${data.firstName}</p>
+            <p><strong>Last Name:</strong> ${data.lastName}</p>
             <p><strong>Email:</strong> ${data.email}</p>
+            <p><strong>Phone Number:</strong> ${data.phoneNumber || "Not provided"}</p>
             <p><strong>Company:</strong> ${data.company || "Not provided"}</p>
             <p><strong>Industry:</strong> ${data.industry || "Not provided"}</p>
-            
             <h3 style="color: #1e293b;">Message</h3>
             <div style="background: #f8fafc; padding: 15px; border-radius: 4px; border-left: 4px solid #6366f1;">
                 <p style="margin: 0; white-space: pre-wrap;">${data.message}</p>

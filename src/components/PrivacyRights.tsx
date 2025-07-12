@@ -386,7 +386,7 @@ export default function PrivacyRights({ language = "en" }: PrivacyRightsProps) {
             </CardHeader>
             <CardContent>
               <ol className="space-y-4">
-                {t.raw("steps").map((step: string, index: number) => (
+                {t.raw(status.requestType === "portability" ? "portabilitySteps" : status.requestType === "deletion" ? "deletionSteps" : "accessSteps").map((step: string, index: number) => (
                   <li key={index} className="flex gap-4">
                     <div className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-green-600 text-sm font-bold text-white">
                       {index + 1}
